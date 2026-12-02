@@ -61,7 +61,7 @@ The current mission is simple: Intercept excess food shipments and redirect them
 > [!cards|dataview collapse 4 img-tiny] PC MECHS
 >  | Portrait                                                                  | Model                                                                             |
 > | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-> | ![Admin/Attachments/Cossack_Custom_SQ.webp\|Cossack_Custom_SQ.webp](/img/user/Admin/Attachments/Cossack_Custom_SQ.webp)     | **[[Database/Mobile Suits/TF-8C Hoplite Custom\|TF-8C Hoplite Custom]]**       |
+> | ![Admin/Attachments/RebelGruntSuit_SQ.webp\|RebelGruntSuit_SQ.webp](/img/user/Admin/Attachments/RebelGruntSuit_SQ.webp)     | **[[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]]**                     |
 > | ![Admin/Attachments/DagDoll_SQ.webp\|DagDoll_SQ.webp](/img/user/Admin/Attachments/DagDoll_SQ.webp)                   | **[[Database/Mobile Suits/ELS-00 Elegant Sky\|ELS-00 Elegant Sky]]**           |
 > | ![Admin/Attachments/Theseus_SQ.webp\|Theseus_SQ.webp](/img/user/Admin/Attachments/Theseus_SQ.webp)                   | **[[Database/Mobile Suits/Kerbstomp\|Kerbstomp]]**                             |
 > | ![Admin/Attachments/Hyper_Seeker_CQC_SQ.webp\|Hyper_Seeker_CQC_SQ.webp](/img/user/Admin/Attachments/Hyper_Seeker_CQC_SQ.webp) | **[[Database/Mobile Suits/MEU-1H Hyper Seeker CQC\|MEU-1H Hyper Seeker CQC]]** |
@@ -77,8 +77,8 @@ The current mission is simple: Intercept excess food shipments and redirect them
 > [!cards|dataview collapse 4 img-tiny] FACTION MECHS
 >  | Mobile Suits                                                          | Name                                                                            |
 > | --------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-> | ![Admin/Attachments/RebelGruntSuit_SQ.webp\|RebelGruntSuit_SQ.webp](/img/user/Admin/Attachments/RebelGruntSuit_SQ.webp) | **[[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]]**                   |
 > | ![Admin/Attachments/GB4_Makhairos.webp\|GB4_Makhairos.webp](/img/user/Admin/Attachments/GB4_Makhairos.webp)         | **[[Database/Mobile Suits/EW-14 Gundam Makhairos\|EW-14 Gundam Makhairos]]** |
+> | ![Admin/Attachments/Cossack_Custom_SQ.webp\|Cossack_Custom_SQ.webp](/img/user/Admin/Attachments/Cossack_Custom_SQ.webp) | **[[Database/Mobile Suits/TF-8C Hoplite Custom\|TF-8C Hoplite Custom]]**     |
 > 
 { .block-language-dataview}
 

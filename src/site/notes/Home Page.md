@@ -28,7 +28,7 @@
 
 
 # Next: [[Session Notes/Episode 06\|Episode 06]] - Dec 8, 2026
-*[[Session Notes/Scenarios/Mission 03\|Mission 03]] Part \-*
+*[[Session Notes/Scenarios/Mission 03\|Mission 03]] Part 2*
 
 ## Where Are You
  

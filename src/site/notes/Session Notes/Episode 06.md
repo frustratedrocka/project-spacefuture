@@ -1,0 +1,98 @@
+---
+{"dg-publish":true,"permalink":"/session-notes/episode-06/","tags":["session"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-02T16:57:09.401-05:00","dg-note-properties":{"tags":["session"],"SESH_Done":false,"SESH_Date":"2026-12-08","SESH_Name":"Break Stuff","SESH_Next":"[[Episode 07]]","SESH_Prev":"[[Session Notes/Episode 05]]","Scenario":"[[Session Notes/Scenarios/Mission 03]]","Scenario_Index":2,"Logline":null,"Attending":["[[Player Characters/August Grier]]","[[Player Characters/Lane Gable]]","[[Player Characters/Menodora Thaliana]]","[[Player Characters/Vergen Koni]]"],"NPCs":[null],"Locations":[null],"Mechs":[null],"Impact":["[[Entity]] Public ::: Private ::: 00YY-MM-DD"],"Changelog":["[[Entity]] ::: Old ::: New"],"Stars_Wishes":["[[Ben]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish"]}}
+---
+
+
+
+# 
+> [!infobox|embed ws-med clean wikipedia]
+> # Vitals
+>> [!blank]
+>
+>|Scenario|Part|Date|
+>|---|:---:|---:|
+>|[[Session Notes/Scenarios/Mission 03\|Mission 03]]|2| 12-08-26 |
+>
+> |Previous|Next|
+> |:---|---:|
+> |[[Session Notes/Episode 05\|Episode 05]]|[[Episode 07\|Episode 07]] |
+> |Postmortem|\- |
+>
+>## Present
+>> [!cards|4 collapse]
+>> 
+>> ![Admin/Attachments/Auggie_Zoom.webp\|cover ht-sm](/img/user/Admin/Attachments/Auggie_Zoom.webp)
+>>  **[[Player Characters/August Grier\|Auggie]]**
+>> 
+>> ![Admin/Attachments/Lane_Zoom.webp\|cover ht-sm](/img/user/Admin/Attachments/Lane_Zoom.webp)
+>> **[[Player Characters/Lane Gable\|Lane]]**
+>> 
+>> ![Admin/Attachments/Mena_Zoom.webp\|cover ht-sm](/img/user/Admin/Attachments/Mena_Zoom.webp)
+>> **[[Player Characters/Menodora Thaliana\|Mena]]**
+>> 
+>> ![Admin/Attachments/Verg_Zoom.webp\|cover ht-sm](/img/user/Admin/Attachments/Verg_Zoom.webp)
+>> **[[Player Characters/Vergen Koni\|Verg]]**
+>
+>----
+>
+>## Appearing
+> | NPCs |
+>| ---- |
+>
+{ .block-language-dataview}
+> 
+>  | Mobile Suits |
+> | ------------ |
+> 
+{ .block-language-dataview}
+> 
+>  | Locations |
+> | --------- |
+> 
+{ .block-language-dataview}
+> 
+> 
+
+!r!
+
+# Episode 06 \- 
+
+*`=choice(!contains(this.Logline, "!r"+"!") or (contains(this.Logline, "!r"+"!") and contains(this.Logline, "!/r"+"!") and "__DG_PUBLISH__" != "__DG_PUBLISH__"), this.Logline, "REDACTED")`*
+
+!/r!
+
+# 
+
+> [!note|bg-c-purple]+ Housekeeping
+> 
+
+> [!cite|bg-c-purple]+ Previously On *Zero Sum*...
+> ==🟢!r!==
+>
+> ==🔴!/r!==
+
+#  
+
+# 
+
+
+# Notes 
+
+
+
+## Stars & Wishes
+| Player | Stars | Wishes |
+| ------ | ----- | ------ |
+
+{ .block-language-dataview}
+
+# 
+>[!cards|txt-c]
+>**Previous**
+>[[Session Notes/Episode 05\|Episode 05]] \- Postmortem
+>
+>**Scenario**
+>[[Session Notes/Scenarios/Mission 03\|Mission 03]]
+>
+>**Next**
+>[[Episode 07\|Episode 07]] \- 
