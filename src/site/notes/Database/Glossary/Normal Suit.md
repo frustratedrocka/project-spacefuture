@@ -1,6 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/database/glossary/normal-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-10-26T04:36:27.830-04:00","dg-note-properties":{"tags":["lore"]}}
+{"dg-publish":true,"permalink":"/database/glossary/normal-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-02T16:05:44.434-05:00","dg-note-properties":{"tags":["lore"]}}
 ---
+
+> [!blank|right ws-med]
+> ![NormalSuitsThroughAGE.png](/img/user/Admin/Attachments/NormalSuitsThroughAGE.png)
 
 A standard human-scale space suit, for when you need protection from hard vacuum but don't feel like getting into [[Database/Glossary/Mobile Suit\|a 20-meter-tall engine of destruction]].
 

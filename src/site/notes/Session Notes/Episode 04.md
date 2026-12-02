@@ -16,7 +16,7 @@
 > |Previous|Next|
 > |:---|---:|
 > |[[Session Notes/Episode 03\|Episode 03]]|[[Session Notes/Episode 05\|Episode 05]] |
-> |Shore Leave|\- |
+> |Shore Leave|Postmortem|
 >
 >## Present
 >> [!cards|3 collapse]
@@ -180,4 +180,4 @@ Cue the most anime fight scene that ever anime'd, and we eventually managed to s
 >[[Session Notes/Scenarios/Into The Blender\|Into The Blender]]
 >
 >**Next**
->[[Session Notes/Episode 05\|Episode 05]] \- 
+>[[Session Notes/Episode 05\|Episode 05]] \- Postmortem

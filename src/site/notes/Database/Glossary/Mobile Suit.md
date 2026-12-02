@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/glossary/mobile-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-10-26T09:21:32.152-04:00","dg-note-properties":{"tags":["lore"]}}
+{"dg-publish":true,"permalink":"/database/glossary/mobile-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-02T15:53:23.972-05:00","dg-note-properties":{"tags":["lore"]}}
 ---
 
 
@@ -18,6 +18,11 @@ Somewhat surprisingly, mobile suits in the emergent century actually do have eje
 
 >[!aside|s-t]+ Tech Marches On
 >Newer cockpits, like the ones used in the [[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]] and now-destroyed [[Database/Mobile Suits/EW-14 Gundam Makhairos\|EW-14 Gundam Makhairos]], are spherical and project a 360 view of their surroundings instead of relying on an incomplete array of discrete monitors. This is visually stunning, incredibly helpful in battle, and nearly impossible to retrofit onto older ground-war era suits, so anyone still using one of those suits who's still attached to it is stuck with the older version.
+>
+> ![cockpit.png](/img/user/Admin/Attachments/cockpit.png) 
+>> [!caption]
+>> Left: Ground war era cockpit.
+>> Right: Modern panoramic cockpit.
 
 The cockpit's survival systems include stabilization thrusters to make sure you can eventually slow down enough to be recovered and mitigate excessive spinning, a set of extremely photoreflective airbags, an emergency air supply, a signal beacon, and explosive bolts and charges meant to launch you out the blown-open back of your MS at speed. Your [[Database/Glossary/Normal Suit\|Normal Suit]] can handle general "being exposed to the vacuum of space" duties for a little while (as occurred in [[Session Notes/Episode 02\|Episode 02]]'s spacewalks); the pod's main function is to keep you from getting splattered during the ejection process, throw you as far from the battle as possible, give you extra oxygen so you can live longer if things go sideways, and light up an impossible-to-miss "I AM A LIFE POD PLEASE COME SAVE MY ASS" sign. 
 

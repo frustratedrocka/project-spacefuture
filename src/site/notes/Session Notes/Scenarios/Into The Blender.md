@@ -56,4 +56,4 @@ The [[Database/Things/Fishbone\|Fishbone]] limps to the industrial colony of [[D
 > [[The Story So Far\|The Story So Far]]
 > 
 > **Next**
-> [[Session Notes/Mission 03\|Mission 03]]
+> [[Session Notes/Scenarios/Mission 03\|Mission 03]]
