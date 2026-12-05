@@ -1,9 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/database/glossary/normal-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-02T16:05:44.434-05:00","dg-note-properties":{"tags":["lore"]}}
+{"dg-publish":true,"permalink":"/database/glossary/normal-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-03T15:02:02.780-05:00","dg-note-properties":{"tags":["lore"]}}
 ---
 
 > [!blank|right ws-med]
 > ![NormalSuitsThroughAGE.png](/img/user/Admin/Attachments/NormalSuitsThroughAGE.png)
+>>[!caption]
+>>Top to bottom, left to right:
+>>Amuro Ray (0079), Chris McKenzie (0080), Kou Uraki (0083), Kamille Bidan (Zeta), Judau Ashta (ZZ), Amuro (CCA), Hathaway Noa (Hathaway's Flash), Seabook Arno (F91), Seabook again (Crossbone), Tobia Arronax (Crossbone), Uso Evin (Victory), Domon Kasshu (G), Heero Yuy (Wing), Garrod Ran (X), Loran Cehak (Turn A), Kira Yamato (SEED), Jesus (SEED Destiny), Shinn Asuka (SEED Destiny), Setsuna F. Seiei (00), Flit Asuno (AGE)
 
 A standard human-scale space suit, for when you need protection from hard vacuum but don't feel like getting into [[Database/Glossary/Mobile Suit\|a 20-meter-tall engine of destruction]].
 

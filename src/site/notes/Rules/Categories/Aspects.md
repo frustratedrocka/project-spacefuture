@@ -188,7 +188,7 @@ When creating your **MECH ASPECTS**, you'll start with a high concept and a trou
 
 Mechs have two gear aspects, representing the equipment loadout you carry into battle. These aspects shape the tactical options available to you and define how your mech actually fights. They can be invoked or compelled like any other aspect, but they also have a few special rules.
 
-A gear aspect provides a single free invoke per scene in a case where it's relevant. Once that free invoke is used, the aspect remains an aspect that can be invoked or compelled like any other 
+A gear aspect can be invoked, compelled, or used as the basis for a declared story detail, as with all other aspects. In addition, it provides a single free invoke per scene in cases where the gear is relevant.
 
 Mech equipment is proportionate to the mech using it, meaning it is enormous, intricate, and requires some lead time for the hangar crew to change out. This means that your gear aspects are not automatically available to rewrite as part of a [[Rules/Categories/Aspects#Milestone\|#Milestone]]. Instead, they may be freely changed when any of the following conditions apply:
 

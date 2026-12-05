@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/glossary/mobile-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-02T15:53:23.972-05:00","dg-note-properties":{"tags":["lore"]}}
+{"dg-publish":true,"permalink":"/database/glossary/mobile-suit/","tags":["lore"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-03T15:11:09.860-05:00","dg-note-properties":{"tags":["lore"]}}
 ---
 
 
@@ -28,6 +28,6 @@ The cockpit's survival systems include stabilization thrusters to make sure you 
 
 An ejection is not subtle, by design. You can secure the beacon afterwards if you don't want the enemy to know where you're landing, but there's rarely any way to hide that an ejection has happened. That said, against foes that have established themselves as not taking prisoners, you can switch that default channel to secured or completely off.
 
-**NOBODY SHOOTS AT LIFE PODS. BECAUSE DOING SO IS *DUMB*.*** As with faking surrender, there are war crimes that will get you tried and shot by the enemy *after* the war, and there are war crimes that will get you absolutely reamed out and possibly court-martialed by your own command *during* the war, and there is very little overlap between those two lists. Shooting life pods falls firmly in the second category. War is hell; that being said, it is marginally less hellish and strategically preferable for everyone involved if losing your mobile suit is not automatically a death sentence.
+**NOBODY SHOOTS AT LIFE PODS. BECAUSE DOING SO IS *DUMB*.** As with faking surrender, there are war crimes that will get you tried and shot by the enemy *after* the war, and there are war crimes that will get you absolutely reamed out and possibly court-martialed by your own command *during* the war, and there is very little overlap between those two lists. Shooting life pods falls firmly in the second category. War is hell; that being said, it is marginally less hellish and strategically preferable for everyone involved if losing your mobile suit is not automatically a death sentence.
 
 Now, if you *do* get taken prisoner and your captors don't have enough food available to hold you, that's a completely different and much more understandable thing. After the Ground War, everybody understands that sometimes them's the breaks. But this universe recognizes a meaningful difference between resource-driven triage-necessitated murder and heat-of-the-moment hors-de-combat murder. 
