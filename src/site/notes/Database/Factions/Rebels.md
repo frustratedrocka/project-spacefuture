@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/rebels/","tags":["faction"],"noteIcon":"","updated":"2026-11-19T05:37:46.708-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Rebels]]","Beliefs":["This Cannot Continue"],"Paragon":[null],"Fealty":6,"Fellowship":8,"Force":4,"Fraternity":2,"Scale":3,"aliases":["Roiders","Rebellion"],"Portrait":"[[Admin/Attachments/RebelInsignia.webp]]","cl":108}}
+{"dg-publish":true,"permalink":"/database/factions/rebels/","tags":["faction"],"noteIcon":"","updated":"2026-12-05T14:31:49.260-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Rebels]]","Beliefs":["This Cannot Continue"],"Paragon":[null],"Fealty":6,"Fellowship":8,"Force":4,"Fraternity":2,"Scale":3,"aliases":["Roiders","Rebellion"],"Portrait":"[[Admin/Attachments/RebelInsignia.webp]]","cl":109}}
 ---
 
 # 
@@ -23,8 +23,10 @@
 >|**FORCE**|4|
 >|**FRATERNITY**|2|
 >
-> 
-> 
+>> [!blank|clean n-th]
+>> | Subfactions |
+>>| ----------- |
+>>
 { .block-language-dataview}
 
 

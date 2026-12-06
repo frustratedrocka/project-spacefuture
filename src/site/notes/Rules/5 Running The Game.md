@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/rules/5-running-the-game/","tags":["rules","chapter"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-11-10T18:52:18.956-05:00","dg-note-properties":{"tags":["rules","chapter"]}}
+{"dg-publish":true,"permalink":"/rules/5-running-the-game/","tags":["rules","chapter"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-05T14:05:05.647-05:00","dg-note-properties":{"tags":["rules","chapter"]}}
 ---
 
 Most of this game's rules apply to everyone, but if you're the GM, there's a few additional ones you need to know about that cover your additional responsibilities.
@@ -96,7 +96,7 @@ In Fate, things that aren't characters can still *behave* like characters mechan
 
 Weird NPCs can have whatever combination of aspects, skills, approaches, stunts, strain, and consequences you feel it takes to make them appropriately relevant (typically this translates to "dangerous", but not always). Break the rules. When you determine their stats, focus your attention more on how this "NPC" might create interesting decisions for the PCs than on strict conceptual accuracy. 
 
-If your game uses recurring grunt mechs, you might consider treating those mechs as weird NPC templates attached to throwaway NPC pilots.
+If your game uses recurring mass-production mechs (e.g. Mobile Suit Gundam's Zaku II), you might consider treating those mechs as weird NPC templates attached to throwaway NPC pilots when using [[Rules/5 Running The Game#Grunts\|#Grunts]].
 
 # Advancing The PCs
 Unlike some games that use experience points or other systems to track the player's progress, power increases in Fate are *entirely* at the GM's discretion. That means it's your responsibility to make sure they happen often enough to satisfy the players, but not so often that the characters get too powerful too fast. 

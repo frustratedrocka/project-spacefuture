@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/independent/","tags":["faction","weird"],"dgShowInlineTitle":true,"noteIcon":"","updated":"2026-11-18T22:32:34.851-05:00","dg-note-properties":{"tags":["faction","weird"],"Faction":"[[Database/Factions/Independent]]","Beliefs":[[null]],"Paragon":"","Fealty":2,"Fellowship":2,"Force":2,"Fraternity":2,"Scale":"N/A","aliases":null,"cl":108}}
+{"dg-publish":true,"permalink":"/database/factions/independent/","tags":["faction","weird"],"dgShowInlineTitle":true,"noteIcon":"","updated":"2026-12-05T14:34:50.027-05:00","dg-note-properties":{"tags":["faction","weird"],"Faction":"[[Database/Factions/Independent]]","Beliefs":[[null]],"Paragon":"","Fealty":2,"Fellowship":2,"Force":2,"Fraternity":2,"Scale":"N/A","aliases":null,"cl":109}}
 ---
 
 
 
-| Subfaction                                              | Beliefs                                 |
-| ------------------------------------------------------- | --------------------------------------- |
-| [[Database/Factions/Blender's Edge\|Blender's Edge]] | Everyone's Got A Price; Ours Are Posted |
+| Subfaction                                              | Beliefs                                 | SCL | FEA | FEL | FOR | FRA |
+| ------------------------------------------------------- | --------------------------------------- | --- | --- | --- | --- | --- |
+| [[Database/Factions/Blender's Edge\|Blender's Edge]] | Everyone's Got A Price; Ours Are Posted | 1   | 2   | 6   | 8   | 4   |
 
 { .block-language-dataview}
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/blender-s-edge/","tags":["faction"],"noteIcon":"","updated":"2026-11-19T09:33:16.753-05:00","dg-note-properties":{"tags":["faction"],"Faction":[["Independent"]],"Beliefs":["Everyone's Got A Price; Ours Are Posted"],"Paragon":[["Beaujolais Rigg"]],"Fealty":2,"Fellowship":2,"Force":2,"Fraternity":2,"Scale":1,"aliases":[null],"cl":108}}
+{"dg-publish":true,"permalink":"/database/factions/blender-s-edge/","tags":["faction"],"noteIcon":"","updated":"2026-12-05T14:35:31.649-05:00","dg-note-properties":{"tags":["faction"],"Faction":[["Independent"]],"Beliefs":["Everyone's Got A Price; Ours Are Posted"],"Paragon":[["Beaujolais Rigg"]],"Fealty":2,"Fellowship":6,"Force":8,"Fraternity":4,"Scale":1,"aliases":[null],"cl":108}}
 ---
 
 # 
@@ -19,9 +19,9 @@
 >|SKILL|RANK|
 >|--|:--:|
 >|**FEALTY**|2|
->|**FELLOWSHIP**|2|
->|**FORCE**|2|
->|**FRATERNITY**|2|
+>|**FELLOWSHIP**|6|
+>|**FORCE**|8|
+>|**FRATERNITY**|4|
 >
 >
 > 

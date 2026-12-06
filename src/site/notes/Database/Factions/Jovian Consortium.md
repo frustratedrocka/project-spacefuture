@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/jovian-consortium/","tags":["faction"],"noteIcon":"","updated":"2026-11-19T09:32:17.116-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Jovian Consortium]]","Beliefs":["Obedience Through Power","Trust The (Long) Process"],"Paragon":"[[Database/People/The CEO]]","Fealty":4,"Fellowship":2,"Force":6,"Fraternity":8,"Scale":5,"aliases":["Insiders","Jovian","Jovians"],"cl":108}}
+{"dg-publish":true,"permalink":"/database/factions/jovian-consortium/","tags":["faction"],"noteIcon":"","updated":"2026-12-05T14:31:22.644-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Jovian Consortium]]","Beliefs":["Obedience Through Power","Trust The (Long) Process"],"Paragon":"[[Database/People/The CEO]]","Fealty":4,"Fellowship":2,"Force":6,"Fraternity":8,"Scale":5,"aliases":["Insiders","Jovian","Jovians"],"cl":109}}
 ---
 
 # 
@@ -23,9 +23,11 @@
 >|**FORCE**|6|
 >|**FRATERNITY**|8|
 >
->## Subfactions
-> - [[Database/Factions/Storm's Eye Heavy Industries\|Storm's Eye Heavy Industries]]
->
+>> [!blank|clean]
+>> | Subfactions                                                                                                                              |
+>>| ---------------------------------------------------------------------------------------------------------------------------------------- |
+>>| [[Database/Factions/Storm's Eye Heavy Industries\|Storm's Eye Heavy Industries]]<br>**SCL** 3 **FEA** 6 **FEL** 4 **FOR** 2 **FRA** 8 |
+>>
 { .block-language-dataview}
 
 
