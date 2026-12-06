@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/faction-hub/","tags":["tracker","index"],"dgShowToc":true,"noteIcon":"","updated":"2026-11-23T22:05:05.653-05:00","dg-note-properties":{"tags":["tracker","index"]}}
+{"dg-publish":true,"permalink":"/faction-hub/","tags":["tracker","index"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-06T00:14:24.558-05:00","dg-note-properties":{"tags":["tracker","index"]}}
 ---
 
 # Factions
@@ -30,8 +30,10 @@
 >|**FORCE**|4|
 >|**FRATERNITY**|2|
 >
-> 
-> 
+>> [!blank|clean n-th]
+>> | Subfactions |
+>>| ----------- |
+>>
 { .block-language-dataview}
 
 
@@ -85,6 +87,8 @@ The current mission is simple: Intercept excess food shipments and redirect them
 </div></div>
 
 
+----
+
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/database/factions/apsis/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
 
@@ -112,8 +116,10 @@ The current mission is simple: Intercept excess food shipments and redirect them
 >|**FORCE**|8|
 >|**FRATERNITY**|6|
 >
->
-> 
+>> [!blank|clean n-th]
+>> | Subfactions |
+>>| ----------- |
+>>
 { .block-language-dataview}
 
 
@@ -157,6 +163,8 @@ Apsis maintains liaison offices on major colonies which provide it with the accu
 </div></div>
 
 
+----
+
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/database/factions/jovian-consortium/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
 
@@ -184,9 +192,11 @@ Apsis maintains liaison offices on major colonies which provide it with the accu
 >|**FORCE**|6|
 >|**FRATERNITY**|8|
 >
->## Subfactions
-> - [[Database/Factions/Storm's Eye Heavy Industries\|Storm's Eye Heavy Industries]]
->
+>> [!blank|clean]
+>> | Subfactions                                                                                                                              |
+>>| ---------------------------------------------------------------------------------------------------------------------------------------- |
+>>| [[Database/Factions/Storm's Eye Heavy Industries\|Storm's Eye Heavy Industries]]<br>**SCL** 3 **FEA** 6 **FEL** 4 **FOR** 2 **FRA** 8 |
+>>
 { .block-language-dataview}
 
 
@@ -222,6 +232,8 @@ Jovian culture firmly believes that nothing worth doing happens quickly. Which, 
 </div></div>
 
 
+----
+
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/database/factions/republic-of-mars/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
 
@@ -249,8 +261,10 @@ Jovian culture firmly believes that nothing worth doing happens quickly. Which, 
 >|**FORCE**|6|
 >|**FRATERNITY**|2|
 >
->
-> 
+>> [!blank|clean n-th]
+>> | Subfactions |
+>>| ----------- |
+>>
 { .block-language-dataview}
 
 
@@ -288,6 +302,8 @@ And then there's the refugee problem. Mars was the first stop for most of those 
 </div></div>
 
 
+----
+
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/database/factions/armada-ejecta/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
 
@@ -315,8 +331,10 @@ And then there's the refugee problem. Mars was the first stop for most of those 
 >|**FORCE**|6|
 >|**FRATERNITY**|4|
 >
-> 
-> 
+>> [!blank|clean n-th]
+>> | Subfactions |
+>>| ----------- |
+>>
 { .block-language-dataview}
 
 
@@ -346,6 +364,8 @@ The Armada is defined by shared identity and broadly accepted practices, rather 
 </div></div>
 
 
+----
+
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/database/factions/mindful-eyes/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
 
@@ -373,8 +393,10 @@ The Armada is defined by shared identity and broadly accepted practices, rather 
 >|**FORCE**|2|
 >|**FRATERNITY**|4|
 >
->
-> 
+>> [!blank|clean n-th]
+>> | Subfactions |
+>>| ----------- |
+>>
 { .block-language-dataview}
 
 
@@ -415,6 +437,8 @@ The Eyes are still processing the idea that the Moondrop and the Ground War all 
 </div></div>
 
 
+----
+
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/database/factions/hive-cult/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
 
@@ -442,8 +466,10 @@ The Eyes are still processing the idea that the Moondrop and the Ground War all 
 >|**FORCE**|4|
 >|**FRATERNITY**|2|
 >
->
-> 
+>> [!blank|clean n-th]
+>> | Subfactions |
+>>| ----------- |
+>>
 { .block-language-dataview}
 
 
@@ -474,6 +500,8 @@ Don't like [[Database/Factions/Mindful Eyes\|Mindful Eyes]] - think they could d
 </div></div>
 
 
+----
+
 # Independent
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/database/factions/independent/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
@@ -483,9 +511,9 @@ Don't like [[Database/Factions/Mindful Eyes\|Mindful Eyes]] - think they could d
 
 
 
-| Subfaction                                              | Beliefs                                 |
-| ------------------------------------------------------- | --------------------------------------- |
-| [[Database/Factions/Blender's Edge\|Blender's Edge]] | Everyone's Got A Price; Ours Are Posted |
+| Subfaction                                              | Beliefs                                 | SCL | FEA | FEL | FOR | FRA |
+| ------------------------------------------------------- | --------------------------------------- | --- | --- | --- | --- | --- |
+| [[Database/Factions/Blender's Edge\|Blender's Edge]] | Everyone's Got A Price; Ours Are Posted | 1   | 2   | 6   | 8   | 4   |
 
 { .block-language-dataview}
 
