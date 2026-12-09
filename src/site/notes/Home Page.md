@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["tracker","gardenEntry"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-02T16:28:15.459-05:00","dg-note-properties":{"tags":["tracker","gardenEntry"],"SESH_Next":"[[Session Notes/Episode 06]]","PCs_Current":["[[Player Characters/August Grier|Auggie]]","[[Player Characters/Lane Gable|Lane]]","[[Player Characters/Menodora Thaliana|Mena]]","[[Player Characters/Vergen Koni|Verg]]"]}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["tracker","gardenEntry"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T02:34:28.772-05:00","dg-note-properties":{"tags":["tracker","gardenEntry"],"SESH_Next":"[[Session Notes/Episode 07]]","PCs_Current":["[[Player Characters/August Grier|Auggie]]","[[Player Characters/Lane Gable|Lane]]","[[Player Characters/Menodora Thaliana|Mena]]","[[Player Characters/Vergen Koni|Verg]]"]}}
 ---
 
 >[!infobox|wm-sm wikipedia embed clean]
@@ -27,24 +27,27 @@
 >**[[Solar Map\|MAP]]**
 
 
-# Next: [[Session Notes/Episode 06\|Episode 06]] - Dec 8, 2026
-*[[Session Notes/Scenarios/Mission 03\|Mission 03]] Part 2*
+# Next: [[Session Notes/Episode 07\|Episode 07]] - Dec 22, 2026
+*[[Session Notes/Scenarios/Break Stuff\|Break Stuff]] Part 3*
 
 ## Where Are You
- 
+**[[Database/Places/Colonies/Hygiea\|Hygiea]]** - Remote Industrial Colony Throwing In With Rebels. Control: [[Database/Factions/Rebels\|Rebels]], Safe-ish Harbor
 
 ## What Are You Doing
 Dealing with the fallout of the successful colony defense
 
 # Previously On Zero Sum
 
-| EP                                  | Impact                                                                                                                           |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [[Session Notes/Episode 05\|05]] | [[Player Characters/August Grier\|August Grier]] assigned an [[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]] while the [[Database/Mobile Suits/TF-8C Hoplite Custom\|Cossack]] is undergoing repairs                 |
-| [[Session Notes/Episode 05\|05]] | [[Player Characters/Menodora Thaliana\|Menodora Thaliana]] placed under [[Player Characters/Lane Gable\|Lane Gable]]'s direct supervision for remainder of [[Database/Places/Colonies/Hygiea\|Hygiea]] stay                          |
-| [[Session Notes/Episode 05\|05]] | #INTEL The [[Database/Mobile Suits/KUD-20 Telomane\|KUD-20 Telomane]]'s manufacturer marks have been drilled out                                                        |
-| [[Session Notes/Episode 05\|05]] | New mission assigned: break into the local [[Database/Mobile Suits/SE-832 Akoni\|Akoni]] garrison *on foot* and *subtly* sabotage the [[Database/Factions/Apsis\|Apsis]] suits. |
-| [[Session Notes/Episode 05\|05]] | [[Player Characters/Vergen Koni\|Vergen Koni]] spotted by the [[Database/Factions/Hive Cult\|Hive Cult]]; they have a picture of his face                                                    |
+| EP                                  | Impact                                                                                                                                                                                              |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Session Notes/Episode 05\|05]] | [[Player Characters/August Grier\|August Grier]] assigned an [[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]] while the [[Database/Mobile Suits/TF-8C Hoplite Custom\|Cossack]] is undergoing repairs                                                                                    |
+| [[Session Notes/Episode 05\|05]] | [[Player Characters/Menodora Thaliana\|Menodora Thaliana]] placed under [[Player Characters/Lane Gable\|Lane Gable]]'s direct supervision for remainder of [[Database/Places/Colonies/Hygiea\|Hygiea]] stay                                                                                             |
+| [[Session Notes/Episode 05\|05]] | #INTEL The [[Database/Mobile Suits/KUD-20 Telomane\|KUD-20 Telomane]]'s manufacturer marks have been drilled out                                                                                                                           |
+| [[Session Notes/Episode 05\|05]] | New mission assigned: break into the local [[Database/Mobile Suits/KCS-832 Akoni\|Akoni]] garrison *on foot* and *subtly* sabotage the [[Database/Factions/Apsis\|Apsis]] suits.                                                                   |
+| [[Session Notes/Episode 05\|05]] | [[Player Characters/Vergen Koni\|Vergen Koni]] spotted by the [[Database/Factions/Hive Cult\|Hive Cult]] on [[Database/Places/Colonies/Hygiea\|Hygiea]]; successfully followed through the Cubes, but they have a picture of his face #HIVE                                                      |
+| [[Session Notes/Episode 06\|06]] | [[Player Characters/Lane Gable\|Lane]] pickpocketed [[Database/People/Nikomo Grue\|Nikomo Grue]]'s keycard, [[Player Characters/Menodora Thaliana\|Mena]] honeypotted him but had to give him her actual contact info                                                |
+| [[Session Notes/Episode 06\|06]] | [[Player Characters/Menodora Thaliana\|Mena]] managed to upload a worm into an [[Database/Mobile Suits/KCS-832 Akoni\|Akoni]] that will spread through the garrison, with a kill code given to [[Database/Places/Colonies/Hygiea\|Hygiea]] command                           |
+| [[Session Notes/Episode 06\|06]] | [[Player Characters/Vergen Koni\|Verg]], while shitfaced, and [[Player Characters/Lane Gable\|Lane]] have a conversation about the possibility of Lane taking up leadership of First Wing. Verg is in favor and says he needs guidance. |
 
 { .block-language-dataview}
 

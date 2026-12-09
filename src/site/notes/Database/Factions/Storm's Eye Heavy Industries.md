@@ -44,12 +44,12 @@ The first large-scale manufacturer of mobile suits. Originally based on [[Databa
 > <table class="dataview table-view-table"><thead class="table-view-thead"><tr class="table-view-tr-header"><th class="table-view-th"><span>Location</span></th><th class="table-view-th"><span>Concept</span></th><th class="table-view-th"><span>Faction</span></th><th class="table-view-th"><span>Control</span></th><th class="table-view-th"><span>Presence</span></th></tr></thead><tbody class="table-view-tbody"></tbody></table><span data-tag-name="dg-ready" aria-hidden="true" style="display: none;"></span>
 
 > [!cards|dataview collapse 4 img-tiny] FACTION MECHS
->  | Mobile Suits                                                            | Name                                                                                    |
-> | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-> | ![Admin/Attachments/RebelGruntSuit_SQ.webp\|RebelGruntSuit_SQ.webp](/img/user/Admin/Attachments/RebelGruntSuit_SQ.webp)   | **[[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]]**                           |
-> | ![Admin/Attachments/Akoni_SQ.webp\|Akoni_SQ.webp](/img/user/Admin/Attachments/Akoni_SQ.webp)                     | **[[Database/Mobile Suits/SE-832 Akoni\|SE-832 Akoni]]**                             |
-> | ![Admin/Attachments/Akoni-E_SQ.webp\|Akoni-E_SQ.webp](/img/user/Admin/Attachments/Akoni-E_SQ.webp)                 | **[[Database/Mobile Suits/SE-832E Akoni Command Type\|SE-832E Akoni Command Type]]** |
-> | ![Admin/Attachments/Hoplite_SQ.webp\|Hoplite_SQ.webp](/img/user/Admin/Attachments/Hoplite_SQ.webp)                 | **[[Database/Mobile Suits/TF-8 Hoplite\|TF-8 Hoplite]]**                             |
-> | ![Admin/Attachments/Hoplite_Striker_SQ.webp\|Hoplite_Striker_SQ.webp](/img/user/Admin/Attachments/Hoplite_Striker_SQ.webp) | **[[Database/Mobile Suits/TF-8S Hoplite Striker\|TF-8S Hoplite Striker]]**           |
+>  | Mobile Suits                                                            | Name                                                                                      |
+> | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+> | ![Admin/Attachments/RebelGruntSuit_SQ.webp\|RebelGruntSuit_SQ.webp](/img/user/Admin/Attachments/RebelGruntSuit_SQ.webp)   | **[[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]]**                             |
+> | ![Admin/Attachments/Akoni_SQ.webp\|Akoni_SQ.webp](/img/user/Admin/Attachments/Akoni_SQ.webp)                     | **[[Database/Mobile Suits/KCS-832 Akoni\|KCS-832 Akoni]]**                             |
+> | ![Admin/Attachments/Akoni-E_SQ.webp\|Akoni-E_SQ.webp](/img/user/Admin/Attachments/Akoni-E_SQ.webp)                 | **[[Database/Mobile Suits/KCS-832E Akoni Command Type\|KCS-832E Akoni Command Type]]** |
+> | ![Admin/Attachments/Hoplite_SQ.webp\|Hoplite_SQ.webp](/img/user/Admin/Attachments/Hoplite_SQ.webp)                 | **[[Database/Mobile Suits/TF-8 Hoplite\|TF-8 Hoplite]]**                               |
+> | ![Admin/Attachments/Hoplite_Striker_SQ.webp\|Hoplite_Striker_SQ.webp](/img/user/Admin/Attachments/Hoplite_Striker_SQ.webp) | **[[Database/Mobile Suits/TF-8S Hoplite Striker\|TF-8S Hoplite Striker]]**             |
 > 
 { .block-language-dataview}

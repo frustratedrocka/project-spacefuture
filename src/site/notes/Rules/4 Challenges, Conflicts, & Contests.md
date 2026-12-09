@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/rules/4-challenges-conflicts-and-contests/","tags":["rules","chapter"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-11-13T12:27:50.453-05:00","dg-note-properties":{"tags":["rules","chapter"]}}
+{"dg-publish":true,"permalink":"/rules/4-challenges-conflicts-and-contests/","tags":["rules","chapter"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-08T19:38:45.063-05:00","dg-note-properties":{"tags":["rules","chapter"]}}
 ---
 
 # Challenges
@@ -13,6 +13,8 @@ To set up a challenge, the GM considers the situation and picks a number of skil
 GMs, do your best to give each character in the scene an opportunity to contribute—aim for a number of skills equal to the number of characters involved. Downsize if you expect to have some of the characters pulled away or distracted by other priorities, or if you want to make room for teamwork. For more difficult challenges, build the challenge with more needed actions than there are characters, in addition to adjusting the difficulties of the actions.
 
 After the rolls have been made, the GM will evaluate the successes, failures, and costs of each action as they interpret how the scene proceeds. It could be that the results lead into another challenge, a contest, or even a conflict. A mix of successes and failures should allow the characters to move forward with a partial victory as they face new entangling complications.
+
+#TENTATIVE Total number of hits needed vs. hits rolled across the pool, not necessarily individual rolls succeeding or failing
 
 # Conflicts
 When multiple characters are pursuing competing objectives at the same time, and too much is happening at once to handle through normal free conversation, the conflict rules kick on to manage the order of events.

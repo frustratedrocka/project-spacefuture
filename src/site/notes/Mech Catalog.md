@@ -5,8 +5,8 @@
 > [!cards|dataview notion 5 img-small] FACTION MECHS
 >  | Mobile Suits                                                              | Name                                                                      | MECH_Concept                                 |
 > | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------- |
-> | ![Admin/Attachments/Akoni_SQ.webp\|Akoni_SQ.webp](/img/user/Admin/Attachments/Akoni_SQ.webp)                       | **[[Database/Mobile Suits/SE-832 Akoni\|Akoni]]**                      | Apsis's First Line of Offense                |
-> | ![Admin/Attachments/Akoni-E_SQ.webp\|Akoni-E_SQ.webp](/img/user/Admin/Attachments/Akoni-E_SQ.webp)                   | **[[Database/Mobile Suits/SE-832E Akoni Command Type\|Akoni-E]]**      | Apsis's First Line Of Offense, Enhanced      |
+> | ![Admin/Attachments/Akoni_SQ.webp\|Akoni_SQ.webp](/img/user/Admin/Attachments/Akoni_SQ.webp)                       | **[[Database/Mobile Suits/KCS-832 Akoni\|Akoni]]**                     | Apsis's First Line of Offense                |
+> | ![Admin/Attachments/Akoni-E_SQ.webp\|Akoni-E_SQ.webp](/img/user/Admin/Attachments/Akoni-E_SQ.webp)                   | **[[Database/Mobile Suits/KCS-832E Akoni Command Type\|Akoni-E]]**     | Apsis's First Line Of Offense, Enhanced      |
 > | ![Admin/Attachments/Cossack_Custom_SQ.webp\|Cossack_Custom_SQ.webp](/img/user/Admin/Attachments/Cossack_Custom_SQ.webp)     | **[[Database/Mobile Suits/TF-8C Hoplite Custom\|Cossack]]**            | High-Performance Line Mech                   |
 > | ![Admin/Attachments/DagDoll_SQ.webp\|DagDoll_SQ.webp](/img/user/Admin/Attachments/DagDoll_SQ.webp)                   | **[[Database/Mobile Suits/ELS-00 Elegant Sky\|Elegant Sky]]**          | Long Range Fire Support                      |
 > | ![Admin/Attachments/Descolada_SQ.webp\|Descolada_SQ.webp](/img/user/Admin/Attachments/Descolada_SQ.webp)               | **[[Database/Mobile Suits/GS-79 Gundam Descolada\|Gundam Descolada]]** | Swashbuckling Space Duellist                 |
