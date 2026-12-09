@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/threads/hive/","tags":["tracker","thread","HIVE"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T16:00:09.682-05:00","dg-note-properties":{"tags":["tracker","thread","HIVE"],"status":"Open","Any":["#HIVE"],"All":[null],"Exclude":[null]}}
+{"dg-publish":true,"permalink":"/threads/hive/","tags":["tracker","thread","HIVE"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T17:29:31.183-05:00","dg-note-properties":{"tags":["tracker","thread","HIVE"],"status":"Open","Any":["#HIVE"],"All":[null],"Exclude":[null],"cl":103}}
 ---
 
 
@@ -50,9 +50,9 @@ Remnants partially organized as [[Database/Factions/Mindful Eyes\|Mindful Eyes]]
 
 >[!blank] LOCATIONS
 
-| Location                                       | Concept                                          | Trouble                      | Faction                                 | Control         | Presence |
-| ---------------------------------------------- | ------------------------------------------------ | ---------------------------- | --------------------------------------- | --------------- | -------- |
-| [[Database/Places/Colonies/Hygiea\|Hygiea]] | Remote Industrial Colony Throwing In With Rebels | Frequent [[Mercenary\|Mercenary]] Raids | [[Database/Factions/Rebels\|Rebels]] | Safe-ish Harbor | \-       |
+| Location                                       | Concept                                          | Trouble                      | Faction                                 | Control         | Presence                                                                                                                                                                                                  |
+| ---------------------------------------------- | ------------------------------------------------ | ---------------------------- | --------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Database/Places/Colonies/Hygiea\|Hygiea]] | Remote Industrial Colony Throwing In With Rebels | Frequent [[Mercenary\|Mercenary]] Raids | [[Database/Factions/Rebels\|Rebels]] | Safe-ish Harbor | [[Database/Factions/Apsis\|Apsis]], <br>[[Database/Factions/Republic Of Mars\|ROM]], <br>[[Database/Factions/Hive Cult\|Hive Cult]], <br>[[Database/Factions/Blender's Edge\|Blender's Edge]] |
 
 { .block-language-dataview}
 

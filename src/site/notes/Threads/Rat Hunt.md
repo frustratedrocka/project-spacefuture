@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/threads/rat-hunt/","tags":["tracker","thread","RAT_HUNT"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-10-21T10:39:35.000-04:00","dg-note-properties":{"tags":["tracker","thread","RAT_HUNT"],"status":"Closed","Any":["#RAT_HUNT"],"All":[null],"Exclude":["#HISTORY"]}}
+{"dg-publish":true,"permalink":"/threads/rat-hunt/","tags":["tracker","thread","RAT_HUNT"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T17:29:13.632-05:00","dg-note-properties":{"tags":["tracker","thread","RAT_HUNT"],"status":"Closed","Any":["#RAT_HUNT"],"All":[null],"Exclude":["#HISTORY"],"cl":103}}
 ---
 
 ## Summary
