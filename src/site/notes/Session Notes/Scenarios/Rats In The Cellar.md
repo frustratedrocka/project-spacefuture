@@ -34,8 +34,8 @@ A successful, impossible decapitation strike against the [[Database/Things/Fishb
 >[!cards|dataview collapse 4 img-tiny] MECHS
 >  | Portrait                                                    | Mobile Suit                                                               |
 > | ----------------------------------------------------------- | ------------------------------------------------------------------------- |
-> | ![Admin/Attachments/Akoni_SQ.webp\|sban cover](/img/user/Admin/Attachments/Akoni_SQ.webp)            | **[[Database/Mobile Suits/KCS-832 Akoni\|Akoni]]**                     |
-> | ![Admin/Attachments/Akoni-E_SQ.webp\|sban cover](/img/user/Admin/Attachments/Akoni-E_SQ.webp)          | **[[Database/Mobile Suits/KCS-832E Akoni Command Type\|Akoni-E]]**     |
+> | ![Admin/Attachments/Akoni_SQ.webp\|sban cover](/img/user/Admin/Attachments/Akoni_SQ.webp)            | **[[Database/Mobile Suits/CS-832 Akoni\|Akoni]]**                      |
+> | ![Admin/Attachments/Akoni-E_SQ.webp\|sban cover](/img/user/Admin/Attachments/Akoni-E_SQ.webp)          | **[[Database/Mobile Suits/CS-832E Akoni Command Type\|Akoni-E]]**      |
 > | ![Admin/Attachments/Cossack_Custom_SQ.webp\|sban cover](/img/user/Admin/Attachments/Cossack_Custom_SQ.webp)   | **[[Database/Mobile Suits/TF-8C Hoplite Custom\|Cossack]]**            |
 > | ![Admin/Attachments/DagDoll_SQ.webp\|sban cover](/img/user/Admin/Attachments/DagDoll_SQ.webp)          | **[[Database/Mobile Suits/ELS-00 Elegant Sky\|Elegant Sky]]**          |
 > | ![Admin/Attachments/GB4_Makhairos.webp\|sban cover](/img/user/Admin/Attachments/GB4_Makhairos.webp)       | **[[Database/Mobile Suits/EW-14 Gundam Makhairos\|Gundam Makhairos]]** |

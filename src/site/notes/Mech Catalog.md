@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/mech-catalog/","tags":["tracker","index"],"noteIcon":"","updated":"2026-10-12T19:33:47.704-04:00","dg-note-properties":{"tags":["tracker","index"]}}
+{"dg-publish":true,"permalink":"/mech-catalog/","tags":["tracker","index"],"noteIcon":"","updated":"2026-12-09T04:24:21.447-05:00","dg-note-properties":{"tags":["tracker","index"]}}
 ---
 
 > [!cards|dataview notion 5 img-small] FACTION MECHS
 >  | Mobile Suits                                                              | Name                                                                      | MECH_Concept                                 |
 > | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------- |
-> | ![Admin/Attachments/Akoni_SQ.webp\|Akoni_SQ.webp](/img/user/Admin/Attachments/Akoni_SQ.webp)                       | **[[Database/Mobile Suits/KCS-832 Akoni\|Akoni]]**                     | Apsis's First Line of Offense                |
-> | ![Admin/Attachments/Akoni-E_SQ.webp\|Akoni-E_SQ.webp](/img/user/Admin/Attachments/Akoni-E_SQ.webp)                   | **[[Database/Mobile Suits/KCS-832E Akoni Command Type\|Akoni-E]]**     | Apsis's First Line Of Offense, Enhanced      |
+> | ![Admin/Attachments/Akoni_SQ.webp\|Akoni_SQ.webp](/img/user/Admin/Attachments/Akoni_SQ.webp)                       | **[[Database/Mobile Suits/CS-832 Akoni\|Akoni]]**                      | Apsis's First Line of Offense                |
+> | ![Admin/Attachments/Akoni-E_SQ.webp\|Akoni-E_SQ.webp](/img/user/Admin/Attachments/Akoni-E_SQ.webp)                   | **[[Database/Mobile Suits/CS-832E Akoni Command Type\|Akoni-E]]**      | Apsis's First Line Of Offense, Enhanced      |
 > | ![Admin/Attachments/Cossack_Custom_SQ.webp\|Cossack_Custom_SQ.webp](/img/user/Admin/Attachments/Cossack_Custom_SQ.webp)     | **[[Database/Mobile Suits/TF-8C Hoplite Custom\|Cossack]]**            | High-Performance Line Mech                   |
 > | ![Admin/Attachments/DagDoll_SQ.webp\|DagDoll_SQ.webp](/img/user/Admin/Attachments/DagDoll_SQ.webp)                   | **[[Database/Mobile Suits/ELS-00 Elegant Sky\|Elegant Sky]]**          | Long Range Fire Support                      |
 > | ![Admin/Attachments/Descolada_SQ.webp\|Descolada_SQ.webp](/img/user/Admin/Attachments/Descolada_SQ.webp)               | **[[Database/Mobile Suits/GS-79 Gundam Descolada\|Gundam Descolada]]** | Swashbuckling Space Duellist                 |
