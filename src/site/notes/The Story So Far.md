@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/the-story-so-far/","tags":["index","tracker"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T16:37:43.333-05:00","dg-note-properties":{"tags":["index","tracker"],"aliases":["Story Hub"]}}
+{"dg-publish":true,"permalink":"/the-story-so-far/","tags":["index","tracker"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T16:38:38.154-05:00","dg-note-properties":{"tags":["index","tracker"],"aliases":["Story Hub"]}}
 ---
 
 
@@ -71,6 +71,19 @@ The [[Database/Things/Fishbone\|Fishbone]] limps to the industrial colony of [[D
 
 
 ----
+# Open Threads
+
+`=choice([[From The Ashes]].dg-publish, " ", "`REDACTED`")`
+
+`=choice([[Rat Hunt]].dg-publish, " ", "`REDACTED`")`
+
+`=choice([[The Believer]].dg-publish, " ", "`REDACTED`")`
+
+`=choice([[Hive]].dg-publish, " ", "`REDACTED`")`
+
+`=choice([[The Fuse]].dg-publish, " ", "`REDACTED`")`
+
+`=choice([[Obsession]].dg-publish, " ", "`REDACTED`")`
 
 ----
 # Persistent Declarations
