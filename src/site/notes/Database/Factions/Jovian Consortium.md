@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/jovian-consortium/","tags":["faction"],"noteIcon":"","updated":"2026-12-05T14:31:22.644-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Jovian Consortium]]","Beliefs":["Obedience Through Power","Trust The (Long) Process"],"Paragon":"[[Database/People/The CEO]]","Fealty":4,"Fellowship":2,"Force":6,"Fraternity":8,"Scale":5,"aliases":["Insiders","Jovian","Jovians"],"cl":109}}
+{"dg-publish":true,"permalink":"/database/factions/jovian-consortium/","tags":["faction"],"noteIcon":"","updated":"2026-12-09T16:17:01.507-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Jovian Consortium]]","Beliefs":["Obedience Through Power","Trust The (Long) Process"],"Paragon":"[[Database/People/The CEO]]","Fealty":4,"Fellowship":2,"Force":6,"Fraternity":8,"Scale":5,"aliases":["Insiders","Jovian","Jovians"],"cl":110}}
 ---
 
 # 
@@ -24,9 +24,9 @@
 >|**FRATERNITY**|8|
 >
 >> [!blank|clean]
->> | Subfactions                                                                                                                              |
->>| ---------------------------------------------------------------------------------------------------------------------------------------- |
->>| [[Database/Factions/Storm's Eye Heavy Industries\|Storm's Eye Heavy Industries]]<br>**SCL** 3 **FEA** 6 **FEL** 4 **FOR** 2 **FRA** 8 |
+>> | Subfactions                                                                                                                                                                                                                             |
+>>| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+>>| **[[Database/Factions/Storm's Eye Heavy Industries\|Storm's Eye Heavy Industries]]**<br>Sell To Everyone - Even You, !r! In War, Prepare For Peace !/r!, One Hand On The Tiller<br>**SCL** 3 **FEA** 6 **FEL** 4 **FOR** 2 **FRA** 8 |
 >>
 { .block-language-dataview}
 

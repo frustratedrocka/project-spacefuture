@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/armada-ejecta/","tags":["faction"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-05T14:32:49.917-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Armada Ejecta]]","Beliefs":["Take Back What's Ours","Loyalty Among Thieves"],"Paragon":"[[Database/People/The Pirate King]]","Fealty":2,"Fellowship":8,"Force":6,"Fraternity":4,"Scale":4,"aliases":["Survivors","Space Pirates"],"Portrait":"[[Admin/Attachments/CV_Recolor.webp]]","cl":109}}
+{"dg-publish":true,"permalink":"/database/factions/armada-ejecta/","tags":["faction"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T16:18:33.914-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Armada Ejecta]]","Beliefs":["Take Back What's Ours","Loyalty Among Thieves"],"Paragon":"[[Database/People/The Pirate King]]","Fealty":2,"Fellowship":8,"Force":6,"Fraternity":4,"Scale":4,"aliases":["Survivors","Space Pirates"],"Portrait":"[[Admin/Attachments/CV_Recolor.webp]]","cl":110}}
 ---
 
 # 

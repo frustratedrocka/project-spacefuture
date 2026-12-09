@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/mobile-suits/cs-832-akoni/","tags":["mech","entity"],"noteIcon":"","updated":"2026-12-08T03:24:42.244-05:00","dg-note-properties":{"tags":["mech","entity"],"aliases":["Akoni"],"Portrait":"[[Admin/Attachments/Akoni_SQ.webp]]","MECH_Concept":"Apsis's First Line of Offense","MECH_Trouble":"Not Meant To Take Punishment","MECH_Gear":["Gatling Cannon","Akoni Bazooka","Underslung SMG","Heat Tanto","[[Database/Things/Neutron Accelerator Cannon]]"],"MECH_Stunts":["**30 SECONDS TO DISPERSE** +1 when you Lead Forcefully to intimidate a group into complying with your demands, +2 if you intend to meet noncompliance with violence against people not in mechs","**SUPPRESSION BARRAGE** +1 when you Shoot to create an advantage involving area denial"],"Faction":["[[Database/Factions/Apsis]]","[[Database/Factions/Storm's Eye Heavy Industries]]"],"DEV_From":null,"Assoc":["[[Database/Things/Brynhildr]]"],"cl":102}}
+{"dg-publish":true,"permalink":"/database/mobile-suits/cs-832-akoni/","tags":["mech","entity"],"noteIcon":"","updated":"2026-12-09T16:11:43.769-05:00","dg-note-properties":{"tags":["mech","entity"],"aliases":["Akoni"],"Portrait":"[[Admin/Attachments/Akoni_SQ.webp]]","MECH_Concept":"Apsis's First Line of Offense","MECH_Trouble":"Not Meant To Take Punishment","MECH_Gear":["Gatling Cannon","Akoni Bazooka","Underslung SMG","Heat Tanto","[[Database/Things/Neutron Accelerator Cannon]]"],"MECH_Stunts":["**30 SECONDS TO DISPERSE** +1 when you Lead Forcefully to intimidate a group into complying with your demands, +2 if you intend to meet noncompliance with violence against people not in mechs","**SUPPRESSION BARRAGE** +1 when you Shoot to create an advantage involving area denial"],"Faction":["[[Database/Factions/Apsis]]","[[Database/Factions/Storm's Eye Heavy Industries]]"],"DEV_From":null,"Assoc":["[[Database/Things/Brynhildr]]"],"cl":102}}
 ---
 
 # 
@@ -28,7 +28,7 @@
 
 The face of institutional violence in the late [[Emergent Century Timeline\|Emergent Century Timeline]]. Apsis commissioned a "dedicated [[Database/Mobile Suits/TF-8 Hoplite\|Hoplite]] killer," and [[Database/Factions/Storm's Eye Heavy Industries\|Storm's Eye Heavy Industries]] delivered. The Akoni series is meant to hit first and hit hard.
 
-
+CS = Caloric Security
 
 ## Data
 

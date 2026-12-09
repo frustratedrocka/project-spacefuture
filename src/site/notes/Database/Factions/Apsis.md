@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/apsis/","tags":["faction"],"noteIcon":"","updated":"2026-12-05T14:32:14.358-05:00","dg-note-properties":{"tags":["faction"],"Portrait":null,"Faction":"[[Database/Factions/Apsis]]","Beliefs":["We Are The Line Between The System And Starvation","Our Ends Justify Any Means"],"Paragon":"[[Database/People/The Man Upstairs]]","Fealty":4,"Fellowship":2,"Force":8,"Fraternity":6,"Scale":5,"aliases":["Oppressors"],"cl":109}}
+{"dg-publish":true,"permalink":"/database/factions/apsis/","tags":["faction"],"noteIcon":"","updated":"2026-12-09T16:17:23.082-05:00","dg-note-properties":{"tags":["faction"],"Portrait":null,"Faction":"[[Database/Factions/Apsis]]","Beliefs":["We Are The Line Between The System And Starvation","Our Ends Justify Any Means"],"Paragon":"[[Database/People/The Man Upstairs]]","Fealty":4,"Fellowship":2,"Force":8,"Fraternity":6,"Scale":5,"aliases":["Oppressors"],"cl":110}}
 ---
 
 # 

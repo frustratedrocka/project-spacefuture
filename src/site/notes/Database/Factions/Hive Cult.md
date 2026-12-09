@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/hive-cult/","tags":["faction"],"noteIcon":"","updated":"2026-12-05T14:33:09.050-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Hive Cult]]","Beliefs":["The Queen's Word Is Law","Their Gift Is Our Destiny","Never Turn A Blind Eye"],"Paragon":"[[Database/People/The Queen]]","Fealty":8,"Fellowship":6,"Force":4,"Fraternity":2,"Scale":"`REDACTED`","aliases":["Cult"],"cl":109}}
+{"dg-publish":true,"permalink":"/database/factions/hive-cult/","tags":["faction"],"noteIcon":"","updated":"2026-12-09T16:18:47.930-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Hive Cult]]","Beliefs":["The Queen's Word Is Law","Their Gift Is Our Destiny","Never Turn A Blind Eye"],"Paragon":"[[Database/People/The Queen]]","Fealty":8,"Fellowship":6,"Force":4,"Fraternity":2,"Scale":"`REDACTED`","aliases":["Cult"],"cl":110}}
 ---
 
 # 
