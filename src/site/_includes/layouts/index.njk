@@ -3,6 +3,7 @@
   <head>
     <title>{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}</title>
     {%include "components/pageheader.njk"%}
+    {%include "components/vercelAnalytics.njk"%}
     {% set slotName = "common.head" %}{% include "components/pluginSlot.njk" %}
     {% set slotName = "index.head" %}{% include "components/pluginSlot.njk" %}
     {% for imp in dynamics.common.head %}
