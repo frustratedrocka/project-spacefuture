@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["tracker","gardenEntry"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T02:34:28.772-05:00","dg-note-properties":{"tags":["tracker","gardenEntry"],"SESH_Next":"[[Session Notes/Episode 07]]","PCs_Current":["[[Player Characters/August Grier|Auggie]]","[[Player Characters/Lane Gable|Lane]]","[[Player Characters/Menodora Thaliana|Mena]]","[[Player Characters/Vergen Koni|Verg]]"]}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["tracker","gardenEntry"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-11T04:56:10.035-05:00","dg-note-properties":{"tags":["tracker","gardenEntry"],"SESH_Next":"[[Session Notes/Episode 07]]","PCs_Current":["[[Player Characters/August Grier|Auggie]]","[[Player Characters/Lane Gable|Lane]]","[[Player Characters/Menodora Thaliana|Mena]]","[[Player Characters/Vergen Koni|Verg]]"]}}
 ---
 
->[!infobox|wm-sm wikipedia embed clean]
-> # Official Playlist
+>[!infobox|wm-sm wikipedia embed clean collapse]
+> ![ZeroSumEventBanner.webp](/img/user/Admin/Attachments/ZeroSumEventBanner.webp)
 > <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3btu7KplmQVJKbQ4Geb64v?utm_source=generator&si=b73b3cd6d8044c58" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 >
 >> [!bug|title-center bg-c-gray]- TROUBLESHOOTING
@@ -34,7 +34,7 @@
 **[[Database/Places/Colonies/Hygiea\|Hygiea]]** - Remote Industrial Colony Throwing In With Rebels. Control: [[Database/Factions/Rebels\|Rebels]], Safe-ish Harbor
 
 ## What Are You Doing
-Dealing with the fallout of the successful colony defense
+Bringing news of [[Database/Factions/Hive Cult\|Hive Cult]] presence on [[Database/Places/Colonies/Hygiea\|Hygiea]] to [[Database/People/Gen Bashaba\|Bashaba]] and [[Database/People/Artel Ward\|Ward]] and seeing what they're willing to let you do about it
 
 # Previously On Zero Sum
 
@@ -67,19 +67,19 @@ Dealing with the fallout of the successful colony defense
 >[!columns|2 no-t ]
 >> [!blank]
 >> ## Current Issues
->> - "What Will You Compromise For A Righteous Cause?"
->> - "Finally, Barely, Enough To Go Around"
->> - "Disparate & Unstable Rebel Coalition"
->> - "Affiliation Is Not Allegiance"
+>> - “What Will You Compromise For A Righteous Cause?”
+>> - “Finally, Barely, Enough To Go Around”
+>> - “Disparate & Unstable Rebel Coalition”
+>> - “Affiliation Is Not Allegiance”
 >
 >> [!blank]
 >> ## Impending Issues
->> - "Old Conflicts Dormant, Not Dead"
->> - "Lurking Shadow Of The [[Database/Factions/Hive Cult\|Hive Cult]]"
->> - "Who Gets To Write The Future?"
+>> - “Old Conflicts Dormant, Not Dead”
+>> - “Lurking Shadow Of The [[Database/Factions/Hive Cult\|Hive Cult]]”
+>> - “Who Gets To Write The Future?”
 
 # Fiction Primer
-It is the year 0092 of the [[Emergent Century Timeline\|Emergent Century Timeline]], and...
+It is the year 0092 of the [[Emergent Century Timeline\|Emergent Century Timeline]], and…
 
 ## The System Is At War
 Eleven years ago, [[Database/History/The Ground War\|The Ground War]] ended with the formation of [[Database/Factions/Apsis\|Apsis]] as an ostensibly-neutral mediating body to prevent humanity's death by self-inflicted starvation. 
@@ -103,5 +103,5 @@ The rules for this specific game are still under construction. For anything not 
 Because there's a few points of the design that have remained a little uncertain throughout this process and unfortunately need extended testing. We'll be starting as-is with just a few pieces of cleanup I still need to do, but remember I've hacked this together from a few different pieces and there may be some adjustments needed.
 
 Specific points:
-- "Does my character feel good at the things their sheet says they're good at?"
-	- I'm aiming for the answer to be "yes, but that doesn't mean I'm immune to bad luck or some random grunt having the stars align and absolutely ruining my day." If it's not landing there after a good few sessions, I'll tweak things. 
+- “Does my character feel good at the things their sheet says they're good at?”
+	- I'm aiming for the answer to be “yes, but that doesn't mean I'm immune to bad luck or some random grunt having the stars align and absolutely ruining my day.” If it's not landing there after a good few sessions, I'll tweak things. 
