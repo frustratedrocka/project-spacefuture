@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/session-notes/episode-01/","tags":["session","sortie"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T16:29:49.635-05:00","dg-note-properties":{"tags":["session","sortie"],"SESH_Done":true,"SESH_Date":"2026-09-29","SESH_Name":"And So It Begins","SESH_Next":"[[Session Notes/Episode 02]]","SESH_Prev":"[[Session Notes/Episode 00B]]","Scenario":"[[Session Notes/Scenarios/Rats In The Cellar]]","Scenario_Index":1,"Logline":"[[Vantrin Almeyer]] launches a surprise attack on the [[Fishbone]], decapitating its command team in a single strike. Second wing is forced to step up in a desperate scramble to save the ship.","Attending":["[[Player Characters/August Grier]]","[[Player Characters/Lane Gable]]","[[Player Characters/Menodora Thaliana]]","[[Player Characters/Vergen Koni]]"],"NPCs":["[[Database/People/Vantrin Almeyer]]","[[Database/People/Gen Bashaba]]","[[Database/People/Artel Ward]]","[[Database/People/Delbrau Enger]]","[[Database/People/Howe Nebreka]]","[[Database/People/Graciela Tor]]","[[Database/People/Anatol Garza]]","[[Database/Things/Brynhildr]]"],"Locations":["[[Database/Things/Fishbone]]"],"Mechs":["[[Database/Mobile Suits/CS-832 Akoni]]","[[Database/Mobile Suits/CS-832E Akoni Command Type]]","[[Database/Mobile Suits/ELS-00 Elegant Sky]]","[[Database/Mobile Suits/TF-8C Hoplite Custom]]","[[Database/Mobile Suits/MEU-1H Hyper Seeker CQC]]","[[Database/Mobile Suits/Kerbstomp]]","[[Database/Mobile Suits/EW-14 Gundam Makhairos]]","[[Database/Mobile Suits/AP-92 Rejunot]]"],"Impact":["Original command staff and First Wing of the [[Fishbone]] KIA by [[Vantrin Almeyer]] and the [[Brynhildr]] team, via an impossible shot that could only have happened with help from a traitor #RAT_HUNT #FROM_THE_ASHES ::: 0092-09-29","XO [[Artel Ward]] brevets new command: Captain [[Gen Bashaba]], Chief Engineer [[Graciela Tor]], Helmsman [[Howe Nebreka]], Chief Comms Officcer [[Delbrau Enger]]; others you don't already personally know #FROM_THE_ASHES ::: 0092-09-29","[[Vergen Koni]] rescues [[Delbrau Enger]] from under debris #RAT_HUNT","[[August Grier]] puts his body on the line to keep the rest of Second Wing from venting into space when a cored suit breaches the hull","Rebel ace pilot [[Anatol Garza]] in critical condition; [[EW-14 Gundam Makhairos]] destroyed along with the rest of First Wing #FROM_THE_ASHES","%% %% ","[[Lane Gable|Lane]] gets the drop on [[Vantrin Almeyer|Vantrin]] and drives him off by frying his joints with [[ELS-00 Elegant Sky|Elegant Sky]]'s EW suite","[[Menodora Thaliana|Mena]] hails a retreating [[Vantrin Almeyer|Vantrin]]: \"You see the state of our ship and your suits; let us go or you'll wish we'd killed you.\" \"Acknowledged.\" ::: #BELIEVER ","#DECLARED [[Fishbone]] has a side workshop / clean room near the hangar used for precision work on human-scale mobile suit parts."],"Changelog":["[[Lane Gable]] ::: Notice 3, Shoot 2 ::: Shoot 3, Notice 2","[[EW-14 Gundam Makhairos]] ::: Concept: Ultimate Prototype Superweapon ::: Concept: Prototype Superweapon, Wrecked Beyond Repair","[[Anatol Garza]] ::: Concept: Legendary Rebel Ace ::: Concept: Catatonic Rebel Ace","[[Delbrau Enger]] ::: Relationship: `null` ::: Relationship: [[Vergen Koni|Verg]] Saved His Life"],"Stars_Wishes":["[[Ben]] ::: Meeting chars, reactions when thrown straight into the fire, finally starting campaign with rat hunt. ::: Want to get more comfortable with aspects","[[`REDACTED`]] ::: Strong character start, looking forward to feeling out place in universe. ::: More sessions to get used to conflict rules","[[`REDACTED`]] ::: Characters, setting, production ::: Get better handle on rules, how stunts work, how to incorporate aspects","[[`REDACTED`]] ::: Intense action start, get hooks in, curious and trying to figure out what to do. ::: New game, new system, getting used to it and hope to get a better handle on things","[[`REDACTED`]] ::: Gundam, sfx, details, exciting start in the middle of something. ::: Not getting August's character as easily as I did with Frost, need time to feel him out"]}}
+{"dg-publish":true,"permalink":"/session-notes/episode-01/","tags":["session","sortie"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-10T13:22:32.824-05:00","dg-note-properties":{"tags":["session","sortie"],"SESH_Done":true,"SESH_Date":"2026-09-29","SESH_Name":"And So It Begins","SESH_Next":"[[Session Notes/Episode 02]]","SESH_Prev":"[[Session Notes/Episode 00B]]","Scenario":"[[Session Notes/Scenarios/Rats In The Cellar]]","Scenario_Index":1,"Logline":"[[Vantrin Almeyer]] launches a surprise attack on the [[Fishbone]], decapitating its command team in a single strike. Second wing is forced to step up in a desperate scramble to save the ship.","Attending":["[[Player Characters/August Grier]]","[[Player Characters/Lane Gable]]","[[Player Characters/Menodora Thaliana]]","[[Player Characters/Vergen Koni]]"],"NPCs":["[[Database/People/Vantrin Almeyer]]","[[Database/People/Gen Bashaba]]","[[Database/People/Artel Ward]]","[[Database/People/Delbrau Enger]]","[[Database/People/Howe Nebreka]]","[[Database/People/Graciela Tor]]","[[Database/People/Anatol Garza]]","[[Database/Things/Brynhildr]]"],"Locations":["[[Database/Things/Fishbone]]"],"Mechs":["[[Database/Mobile Suits/CS-832 Akoni]]","[[Database/Mobile Suits/CS-832E Akoni Command Type]]","[[Database/Mobile Suits/ELS-00 Elegant Sky]]","[[Database/Mobile Suits/TF-8C Hoplite Custom]]","[[Database/Mobile Suits/MEU-1H Hyper Seeker CQC]]","[[Database/Mobile Suits/Kerbstomp]]","[[Database/Mobile Suits/EW-14 Gundam Makhairos]]","[[Database/Mobile Suits/AP-92 Rejunot]]"],"Impact":["Original command staff and First Wing of the [[Fishbone]] KIA by [[Vantrin Almeyer]] and the [[Brynhildr]] team, via an impossible shot that could only have happened with help from a traitor #RAT_HUNT #FROM_THE_ASHES ::: 0092-09-29","XO [[Artel Ward]] brevets new command: Captain [[Gen Bashaba]], Chief Engineer [[Graciela Tor]], Helmsman [[Howe Nebreka]], Chief Comms Officcer [[Delbrau Enger]]; others you don't already personally know #FROM_THE_ASHES ::: 0092-09-29","[[Vergen Koni]] rescues [[Delbrau Enger]] from under debris #RAT_HUNT","[[August Grier]] puts his body on the line to keep the rest of Second Wing from venting into space when a cored suit breaches the hull","Rebel ace pilot [[Anatol Garza]] in critical condition; [[EW-14 Gundam Makhairos]] destroyed along with the rest of First Wing #FROM_THE_ASHES","%% %% ","[[Lane Gable|Lane]] gets the drop on [[Vantrin Almeyer|Vantrin]] and drives him off by frying his joints with [[ELS-00 Elegant Sky|Elegant Sky]]'s EW suite","[[Menodora Thaliana|Mena]] hails a retreating [[Vantrin Almeyer|Vantrin]]: \"You see the state of our ship and your suits; let us go or you'll wish we'd killed you.\" \"Acknowledged.\" ::: #BELIEVER ","#DECLARED [[Fishbone]] has a side workshop / clean room near the hangar used for precision work on human-scale mobile suit parts."],"Changelog":["[[Lane Gable]] ::: Notice 3, Shoot 2 ::: Shoot 3, Notice 2","[[EW-14 Gundam Makhairos]] ::: Concept: Ultimate Prototype Superweapon ::: Concept: Prototype Superweapon, Wrecked Beyond Repair","[[Anatol Garza]] ::: Concept: Legendary Rebel Ace ::: Concept: Catatonic Rebel Ace","[[Delbrau Enger]] ::: Relationship: `null` ::: Relationship: [[Vergen Koni|Verg]] Saved His Life"],"Stars_Wishes":["[[Ben]] ::: Meeting chars, reactions when thrown straight into the fire, finally starting campaign with rat hunt. ::: Want to get more comfortable with aspects","[[`REDACTED`]] ::: Strong character start, looking forward to feeling out place in universe. ::: More sessions to get used to conflict rules","[[`REDACTED`]] ::: Characters, setting, production ::: Get better handle on rules, how stunts work, how to incorporate aspects","[[`REDACTED`]] ::: Intense action start, get hooks in, curious and trying to figure out what to do. ::: New game, new system, getting used to it and hope to get a better handle on things","[[`REDACTED`]] ::: Gundam, sfx, details, exciting start in the middle of something. ::: Not getting August's character as easily as I did with Frost, need time to feel him out"]}}
 ---
 
 
@@ -22,7 +22,7 @@
 >> [!cards|4 collapse]
 >> 
 >> ![Admin/Attachments/Auggie_Zoom.webp\|cover ht-sm](/img/user/Admin/Attachments/Auggie_Zoom.webp)
->>  **[[Player Characters/August Grier\|Auggie]]**
+>> **[[Player Characters/August Grier\|Auggie]]**
 >> 
 >> ![Admin/Attachments/Lane_Zoom.webp\|cover ht-sm](/img/user/Admin/Attachments/Lane_Zoom.webp)
 >> **[[Player Characters/Lane Gable\|Lane]]**
@@ -86,7 +86,7 @@
 > 
 > Eight months ago, Apsis, the administrator of the solar system's food logistics, cut its caloric allocation to three colonies below starvation levels in response to escalating protests and demonstrations. Seven months ago, the armed [[Database/Factions/Rebels\|rebellion]] began. 
 > 
-> You are rebel pilots, currently serving aboard a Guernica-class destroyer semi-affectionately nicknamed "The [[Database/Things/Fishbone\|Fishbone]]." It's small, tough to get rid of, and once it gets stuck in it can absolutely ruin someone's day. You are Second Wing, assigned primarily to support First Wing's proven aces. This voyage has already seen two successful convoy raids, but also gained the attention of the [[Database/Factions/Apsis\|Apsis]] pursuit cruiser [[Database/Things/Brynhildr\|Brynhildr]], which has spent the last few weeks glued to your stern. You've managed to stay ahead of the Brynhildr so far, so pending new orders, you're now engaged in everyone's favorite military pastime: "hurry up and wait."
+> You are rebel pilots, currently serving aboard a Guernica-class destroyer semi-affectionately nicknamed “The [[Database/Things/Fishbone\|Fishbone]].” It's small, tough to get rid of, and once it gets stuck in it can absolutely ruin someone's day. You are Second Wing, assigned primarily to support First Wing's proven aces. This voyage has already seen two successful convoy raids, but also gained the attention of the [[Database/Factions/Apsis\|Apsis]] pursuit cruiser [[Database/Things/Brynhildr\|Brynhildr]], which has spent the last few weeks glued to your stern. You've managed to stay ahead of the Brynhildr so far, so pending new orders, you're now engaged in everyone's favorite military pastime: “hurry up and wait.”
 > 
 > Now, at this moment I would very much like you all to tell me where on the ship you are *that is not near the hangar*, and what you're doing there, at the moment the bridge is hit.
 
@@ -133,23 +133,23 @@ Vergen “I saw this blast, it was a giant fucking laser.”
 
 Menodora “It rocked our shit.”
 
-Vergen “Whatever it is, it’s hammering us hard!”
+Vergen “Whatever it is, it's hammering us hard!”
 
 Vergen always has his flight suit on, with a multicolor trenchcoat over it currently flapping in the breeze.
 
-All of August’s clothes are oversized and ill-fitting.
+All of August's clothes are oversized and ill-fitting.
 
 Menodora had the jumpsuit on with the arms tied around the waist, wrestling into it as they make their way down.
 
 First Obstacle
 
-An emergency bulkhead is sealed in front of us so we can’t get through our main route.
+An emergency bulkhead is sealed in front of us so we can't get through our main route.
 
 Menodora goes If you can build it, I can break it. Pointing out she grew up on ships and has a bunch of self-taught engineering and coding skills. While the roll is a success, there is a complication and that complication is a collapsed wall and debris in the hallway.
 
 [[Database/People/Delbrau Enger\|Delbrau Enger]] is pinned under debris in front of us. Vergen, recognizing Del, goes to lift the debris off and help. He rolls a success with style. Verden uses his knowledge of leverage to effortlessly move the debris off and pull Del out.
 
-(`REDACTED` uses the boost to remind Del Don’t just think of us as backups, we’re competent too)
+(`REDACTED` uses the boost to remind Del Don't just think of us as backups, we're competent too)
 
 Del runs off to go to CiC, we are going through the bulkhead but there is still a partially-collapsed debris field.
 
@@ -167,13 +167,13 @@ Auggie goes to protect us from the beam, believing his life is expendable. (Spen
 
 The beam probably cored a mech, considering now the section we are in is now venting atmosphere. Menodora spends a fate point to spot that there is clean room for handling repairing more sensitive components of mecha, and that it has a sealable atmosphere and a backway to get to the hanger.
 
-4 dead Akonis floating in space. One of First Wing was killed and their Gundam coring is what blew the hole. Vergen gives Menodora a roll of tape to take a second to patch up. It succeeds but it’s not a strong patch.
+4 dead Akonis floating in space. One of First Wing was killed and their Gundam coring is what blew the hole. Vergen gives Menodora a roll of tape to take a second to patch up. It succeeds but it's not a strong patch.
 
 Lane is attempting to Interface Quickly with a computer to get us to the hanger.
 
 Vergen is strapping on his helmet and launching himself to get to his mobile suit as fast as possible, getting to the airlock before the hangers to get suits on and cycle through.
 
-Another member of First Wing goes down, and we can feel the ship shake from the blast even if we’re not sure how many Akonis there still are.
+Another member of First Wing goes down, and we can feel the ship shake from the blast even if we're not sure how many Akonis there still are.
 
 We get our suits on and are rushing through the airlock to get to our mecha.
 
@@ -182,9 +182,9 @@ We are about to do the fastest pre-flight checks possible, but what do we refuse
 Menodora refuses to fly without checking her chaff launcher
 August checks his weapons and once he gets the OK he goes
 Lane checks his weapons and makes sure he can boost+use thrusters
-Vergen doesn’t skip thrusters or weapons but is currently skipping sensors
+Vergen doesn't skip thrusters or weapons but is currently skipping sensors
 
-Auggie’s superstition is he never puts his helmets on before seating, and also smacks a shattered console before going
+Auggie's superstition is he never puts his helmets on before seating, and also smacks a shattered console before going
 
 Menodora kisses two fingers of right hand and taps the console before going
 
@@ -201,7 +201,7 @@ Menodora - Kerbstomp - launches
 > [!blank|right] 
 > <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7zS49oB85kgsbgaUDUgwiN?utm_source=generator&theme=0&si=fffa88588e394499" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
-3 normal [[Database/Mobile Suits/CS-832 Akoni\|Akonis]] and one[[Database/Mobile Suits/CS-832E Akoni Command Type\|command type]] remain, and only the [[Database/Mobile Suits/EW-14 Gundam Makhairos\|Gundam Makhairos]] is missing one arm and both legs. Makairos attempts one desperate last move by spinning and launching itself, and while it kills a mech it explodes. The escape pod is damaged so we don’t know if they survived even though they did have a successful separation.
+3 normal [[Database/Mobile Suits/CS-832 Akoni\|Akonis]] and one[[Database/Mobile Suits/CS-832E Akoni Command Type\|command type]] remain, and only the [[Database/Mobile Suits/EW-14 Gundam Makhairos\|Gundam Makhairos]] is missing one arm and both legs. Makairos attempts one desperate last move by spinning and launching itself, and while it kills a mech it explodes. The escape pod is damaged so we don't know if they survived even though they did have a successful separation.
 
 “This is Lieutenant Commander [[Database/People/Vantrin Almeyer\|Vantrin Almeyer]] of the [[Database/Things/Brynhildr\|Brynhildr]], you have the chance to surrender. Stand down and you will be spared.”
 
@@ -222,11 +222,11 @@ Menodora ties with the Akoni and it is tied up
 
 Because it is tied up, when August goes to shoot with a massive advantage. He shoots it in the back three times and has Meno kick it away before it explodes in her face.
 
-The other Akoni attempts to shoot a lot of suppressive fire into Vergen’s back. Vergen manages to dodge and is completely fine.
+The other Akoni attempts to shoot a lot of suppressive fire into Vergen's back. Vergen manages to dodge and is completely fine.
 
 Vantrin attempts to back away but Vergen is making sure to stay on him. Vergen gets a catastrophic failure dealing with Vantrin, who gives Vergen 2 harm slashing at his mobile suit attempting to barrel past him
 
-Lane goes to shoot Vantrin, and even with Underdogs Can Win being invoked, doesn’t succeed the roll. Works to make sure he lands out of Vantrin’s view.
+Lane goes to shoot Vantrin, and even with Underdogs Can Win being invoked, doesn't succeed the roll. Works to make sure he lands out of Vantrin's view.
 
 Menodora is going for the other Akoni mech and engages her drill in an attempt to core it.
 
@@ -256,30 +256,30 @@ Vantrin concedes at the top of the round. He loses, and burns a full retreat bac
 
 The fight is over, all grunt Akonis are dead, the fight is over but while that is happening the Fishbone is crippled and limping.
 
-Menodora calls Vantrin and goes, “Yeah we can see our ship and so can you, you fuck off and let us fuck off and we’ll leave you alone. Or you’ll wish we’d cored your mech and kill you in the explosion.”
+Menodora calls Vantrin and goes, “Yeah we can see our ship and so can you, you fuck off and let us fuck off and we'll leave you alone. Or you'll wish we'd cored your mech and kill you in the explosion.”
 
 > [!note|bg-c-purple]+
-> Vantrin's response while leaving: "Acknowledged."
+> Vantrin's response while leaving: “Acknowledged.”
 
-Now we’re back to the Fishbone
+Now we're back to the Fishbone
 
-We manage to find [[Database/People/Anatol Garza\|Anatol Garza]] a (Makairos’ pilot) in the escape pod and bring him back, but he’s catatonic as he’s rushed to medbay.
+We manage to find [[Database/People/Anatol Garza\|Anatol Garza]] a (Makairos' pilot) in the escape pod and bring him back, but he's catatonic as he's rushed to medbay.
 
-As the engines of the ship shudder back to life, our XO’s voice comes over the loudspeakers and requests Second Wing to CiC while all other hands are sent to repair stations.
+As the engines of the ship shudder back to life, our XO's voice comes over the loudspeakers and requests Second Wing to CiC while all other hands are sent to repair stations.
 
-Helmets stay on due to the damage as we make our way to CiC. XO Ward, alongside [[Database/People/Gen Bashaba\|Gen Bashaba]], a competent up and coming young officer, now in Captain’s stripes. The rest of the bridge crew is similar, as XO Ward has needed to brevet an entirely new command staff as most of the old staff was killed when the bridge went up.
+Helmets stay on due to the damage as we make our way to CiC. XO Ward, alongside [[Database/People/Gen Bashaba\|Gen Bashaba]], a competent up and coming young officer, now in Captain's stripes. The rest of the bridge crew is similar, as XO Ward has needed to brevet an entirely new command staff as most of the old staff was killed when the bridge went up.
 
-Now-Captain Bashaba speaks. “There’s nothing I can say, to make what happened today not a disaster. We were hit out of nowhere, and we were hit hard. We are alive because all of us who are left worked together, trusted each other, picked up the slack supported each other.” She looks at all of us in turn.
+Now-Captain Bashaba speaks. “There's nothing I can say, to make what happened today not a disaster. We were hit out of nowhere, and we were hit hard. We are alive because all of us who are left worked together, trusted each other, picked up the slack supported each other.” She looks at all of us in turn.
 
-“New Captain, [[Database/People/Gen Bashaba\|Gen Bashaba]]"
+“New Captain, [[Database/People/Gen Bashaba\|Gen Bashaba]]”
 
 “New helmsman, [[Database/People/Howe Nebreka\|Howe Nebreka]].”
 
 “New Chief of Engineering, [[Database/People/Graciela Tor\|Graciela Tor]].”
 
-"New Comms Officer, [[Database/People/Delbrau Enger\|Delbrau Enger]]"
+“New Comms Officer, [[Database/People/Delbrau Enger\|Delbrau Enger]]”
 
-The Captain continues, “We will mourn, and we will endure, and we will win, and we will do it together. I’m counting on you all, dismissed.”
+The Captain continues, “We will mourn, and we will endure, and we will win, and we will do it together. I'm counting on you all, dismissed.”
 
 Ward speaks up as we attempt to leave the room. “Second Wing, excuse me, hang back please.”
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/places/colonies/hygiea/","tags":["location","entity"],"noteIcon":"","updated":"2026-12-09T16:10:44.006-05:00","dg-note-properties":{"tags":["location","entity"],"aliases":null,"Type":"[[Database/Glossary/Colony]]","Faction":["[[Database/Factions/Rebels]]"],"Control":"Safe-ish Harbor","Faction_Presence":["[[Database/Factions/Apsis]]","[[Database/Factions/Republic Of Mars|ROM]]","[[Database/Factions/Hive Cult]]","[[Database/Factions/Blender's Edge]]"],"Portrait":"[[Admin/Attachments/cs1-cybercity-industrial-area-heavy-detailed-cyberpunk-v0-45wzfpplxm2d1-647414128.jpg]]","Concept":"Remote Industrial Colony Throwing In With Rebels","Trouble":"Frequent [[Mercenary]] Raids","Aspects":["Prominent On The [[Fight Pits]] Circuit","Typical Colony Population, Less-Than-Typical Space","With You, But Still Needs [[Apsis]] Shipments"],"cl":104}}
+{"dg-publish":true,"permalink":"/database/places/colonies/hygiea/","tags":["location","entity"],"noteIcon":"","updated":"2026-12-14T21:54:34.882-05:00","dg-note-properties":{"tags":["location","entity"],"aliases":null,"Type":"[[Database/Glossary/Colony]]","Faction":["[[Database/Factions/Rebels]]"],"Control":"Safe-ish Harbor","Faction_Presence":["[[Database/Factions/Apsis]]","[[Database/Factions/Republic Of Mars|ROM]]","[[Database/Factions/Hive Cult]]","[[Database/Factions/Blender's Edge]]"],"Portrait":"[[Admin/Attachments/cs1-cybercity-industrial-area-heavy-detailed-cyberpunk-v0-45wzfpplxm2d1-647414128.jpg]]","Concept":"Remote Industrial Colony Throwing In With Rebels","Trouble":"Frequent [[Mercenary]] Raids","Aspects":["Prominent On The [[Fight Pits]] Circuit","Typical Colony Population, Less-Than-Typical Space","With You, But Still Needs [[Apsis]] Shipments"],"cl":104}}
 ---
 
 # 
@@ -10,7 +10,7 @@
 >
 > 
 >
->> [!blank|clean n-th]  VITALS
+>> [!blank|clean n-th] VITALS
 >> | | |
 >> |--|--|
 >> |**BODY**|[[Database/Glossary/Colony\|Colony]]|

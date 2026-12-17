@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/session-notes/scenarios/into-the-blender/","tags":["index","mission","tracker"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T15:23:29.947-05:00","dg-note-properties":{"tags":["index","mission","tracker"],"SCEN_Prev":[["Rats In The Cellar"]],"SCEN_Next":[["Break Stuff"]]}}
+{"dg-publish":true,"permalink":"/session-notes/scenarios/into-the-blender/","tags":["index","mission","tracker"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T19:05:30.015-05:00","dg-note-properties":{"tags":["index","mission","tracker"],"SCEN_Prev":"[[Session Notes/Scenarios/Rats In The Cellar]]","SCEN_Next":"[[Session Notes/Scenarios/Break Stuff]]"}}
 ---
 
 ## Summary

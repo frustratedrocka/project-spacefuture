@@ -456,7 +456,7 @@ The Eyes are still processing the idea that the Moondrop and the Ground War all 
 >>|||
 >>|--|--|
 >>|**PARAGON**|[[Database/People/The Queen\|The Queen]]|
->>|**BELIEFS**|"The Queen's Word Is Law",<br>"Their Gift Is Our Destiny",<br>"Never Turn A Blind Eye"|
+>>|**BELIEFS**|“The Queen's Word Is Law",<br>"Their Gift Is Our Destiny",<br>"Never Turn A Blind Eye”|
 >>|**SCALE**|!r! 2 !/r!|
 >
 >|SKILL|RANK|
@@ -478,7 +478,7 @@ Hive Cultists
 
 They decide they want in on [[Database/History/The Hive Mind\|The Hive Mind]] even though it has been cut off, which leads down a path of kidnapping, experimentation, and cannibalism. This leads to something like a mixture of the hivemind and Superkuru coming into being; it's all the worst aspects of the concept of a Hivemind the OG avoided. 
 
-Don't like [[Database/Factions/Mindful Eyes\|Mindful Eyes]] - think they could do better if only they were given a chance. If they find a member, *take them*. "Never Turn A Blind Eye" includes being ever-vigilant and never missing an opportunity.
+Don't like [[Database/Factions/Mindful Eyes\|Mindful Eyes]] - think they could do better if only they were given a chance. If they find a member, *take them*. “Never Turn A Blind Eye” includes being ever-vigilant and never missing an opportunity.
 
 `REDACTED`
 

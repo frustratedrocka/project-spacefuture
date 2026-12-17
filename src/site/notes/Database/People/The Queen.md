@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/people/the-queen/","tags":["npc","character","entity","major","paragon"],"noteIcon":"","updated":"2026-12-05T14:06:36.507-05:00","dg-note-properties":{"Strain_LIVE":0,"Armor_LIVE":0,"Consequences":["2 Mild ::: ","2 Mild ::: Locked until Persevere 5","4 Mod ::: ","6 Svr ::: "],"Breakdown":["2 Dnt ::: ","2 Dmg ::: ","4 Dsbl ::: ","6 Doom ::: "],"MECH_Gear":["`REDACTED`","`REDACTED`"],"tags":["npc","character","entity","major","paragon"],"aliases":[null],"Perf_Notes":[null],"Portrait":"[[Admin/Attachments/GenericFeddie_SQ.webp]]","portrait_Link":"![[Admin/Attachments/GenericFeddie_SQ.webp]]","Factions":[{"Faction":"[[Hive Cult]]","Influence":3}],"Origin":null,"Assoc":null,"Concept":"`REDACTED`","Relationship":"Relationship","Loyalty":"`REDACTED`","Aspects":[null,null,null],"Stunts":[null],"Strain":4,"MECH_Model":["[[Database/Mobile Suits/Eubiont]]"],"MECH_Secret":true,"Armor":4,"MECH_Relationship":"`REDACTED`","Skills":["Acquire 0","Fight 0","Interface 0","Know 0","Lead 0","Move 0","Network 0","Notice 0","Operate 0","Persevere 0","Shoot 0","Sway 0","Tend 0","Tinker 0","Understand 0"],"Approaches":["Quickly 0","Boldly 0","Forcefully 0","Cleverly 0","Subtly 0","Carefully 0"],"Stats_On":false,"Skills_On":false,"Stunts_On":false,"cl":113}}
+{"dg-publish":true,"permalink":"/database/people/the-queen/","tags":["npc","character","entity","major","paragon"],"noteIcon":"","updated":"2026-12-10T20:11:20.000-05:00","dg-note-properties":{"Strain_LIVE":0,"Armor_LIVE":0,"Consequences":["2 Mild ::: ","2 Mild ::: Locked until Persevere 5","4 Mod ::: ","6 Svr ::: "],"Breakdown":["2 Dnt ::: ","2 Dmg ::: ","4 Dsbl ::: ","6 Doom ::: "],"MECH_Gear":["`REDACTED`","`REDACTED`"],"tags":["npc","character","entity","major","paragon"],"aliases":[null],"Perf_Notes":[null],"Portrait":"[[Admin/Attachments/GenericFeddie_SQ.webp]]","portrait_Link":"![[Admin/Attachments/GenericFeddie_SQ.webp]]","Factions":[{"Faction":"[[Hive Cult]]","Influence":3}],"Origin":null,"Assoc":null,"Concept":"`REDACTED`","Relationship":"Relationship","Loyalty":"`REDACTED`","Aspects":[null,null,null],"Stunts":[null],"Strain":4,"MECH_Model":["[[Database/Mobile Suits/DX-Ω Eubiont]]"],"MECH_Secret":true,"Armor":4,"MECH_Relationship":"`REDACTED`","Skills":["Acquire 0","Fight 0","Interface 0","Know 0","Lead 0","Move 0","Network 0","Notice 0","Operate 0","Persevere 0","Shoot 0","Sway 0","Tend 0","Tinker 0","Understand 0"],"Approaches":["Quickly 0","Boldly 0","Forcefully 0","Cleverly 0","Subtly 0","Carefully 0"],"Stats_On":false,"Skills_On":false,"Stunts_On":false,"cl":113}}
 ---
 
 # 
@@ -28,7 +28,7 @@
 >>[!blank|n-th clean embed] MECH VITALS
 >> |  |  |
 >> |--|--|
->> |**MODEL**|[[Database/Mobile Suits/Eubiont\|Eubiont]]|
+>> |**MODEL**|[[Database/Mobile Suits/DX-Ω Eubiont\|DX-Ω Eubiont]]|
 >> | **ARMOR**|`REDACTED`|
 > 
 >> [!blank|clean embed tbl-u-1] BREAKDOWN
@@ -65,7 +65,7 @@
 !h!
 
 > [!blank|embed clean] MECH STUNTS
-> <table class="dataview table-view-table"><thead class="table-view-thead"><tr class="table-view-tr-header"><th class="table-view-th"><span>Mech Stunts</span></th></tr></thead><tbody class="table-view-tbody"><tr><td><span><strong>FUNNEL CAGE</strong> When you Operate Forcefully to create an advantage by using your funnels to limit your opponent's mobility, gain an additional free invoke if you succeed, or turn a tie into a full success.</span></td></tr><tr><td><span><strong>PINNED BUTTERFLY</strong> +1 when you Shoot to try and finish off a target that your funnels and/or cultists have pinned down, +2 if you might hit a cultist in the shot's path.</span></td></tr></tbody></table><span data-tag-name="dg-ready" aria-hidden="true" style="display: none;"></span>
+> <table class="dataview table-view-table"><thead class="table-view-thead"><tr class="table-view-tr-header"><th class="table-view-th"><span>Mech Stunts</span></th></tr></thead><tbody class="table-view-tbody"><tr><td><span><strong>ALL-RANGE ATTACK</strong> When an enemy enters or ends a turn in the same zone as the Eubiont, you may make them defend against a fixed Good (2) attack as your mentally-controlled funnel drones shoot at them automatically from multiple directions.</span></td></tr><tr><td><span><strong>FUNNEL CAGE</strong> When you Understand Forcefully to create an advantage by using your funnels to limit your opponent's mobility, gain an additional free invoke if you succeed, or turn a tie into a full success.</span></td></tr><tr><td><span><strong>PINNED BUTTERFLY</strong> +1 when you Shoot to try and finish off a target that your funnels and/or cultists have pinned down, +2 if you might hit a cultist in the shot's path.</span></td></tr></tbody></table><span data-tag-name="dg-ready" aria-hidden="true" style="display: none;"></span>
 
 !/h!
 

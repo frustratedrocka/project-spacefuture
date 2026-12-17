@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/database/glossary/ship/","tags":["lore","index"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-10-26T09:42:57.850-04:00","dg-note-properties":{"tags":["lore","index"]}}
+{"dg-publish":true,"permalink":"/database/glossary/ship/","tags":["lore","index"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-14T22:35:17.224-05:00","dg-note-properties":{"tags":["lore","index"]}}
 ---
 
 ## A brief history of space battles
 
 1. Originally, warships just blast the hell out of each other from maximum range with missiles and cannons.
-2. Ship-based shell rounds are commonplace; ship-based slug rounds were banned pretty much immediately when people realized "hey this car-sized piece of metal is going to keep going until it eventually hits something and we are currently building colonies that can't stand up to those impacts. Same reason that even now the Big Gun of choice for mobile suits is the rocket launcher / bazooka instead of a railgun or gauss cannon. "Small" arms like MS machine guns and vulcans bounce off ships and colonies; equivalent to micrometeorites they're built to take.
+2. Ship-based shell rounds are commonplace; ship-based slug rounds were banned pretty much immediately when people realized “hey this car-sized piece of metal is going to keep going until it eventually hits something and we are currently building colonies that can't stand up to those impacts. Same reason that even now the Big Gun of choice for mobile suits is the rocket launcher / bazooka instead of a railgun or gauss cannon. “Small” arms like MS machine guns and vulcans bounce off ships and colonies; equivalent to micrometeorites they're built to take.
 3. Beam weapons are invented as an ammo-free, long-but-not-unlimited range, Newton-safe alternative for a ship's heaviest firepower
 4. [[Database/Glossary/MV field\|MV field]] invented; long range engagements become completely obsolete as combatant ships are forced to close distance to have a chance of actually hitting each other.
 5. Strike craft become more and more prominent - bombers try and take out precise weak points in enemy ship's hull, fighters defend their own bombers and take out enemy bombers. Ship main guns now mostly end a fight once the strike craft have decided it.
@@ -22,7 +22,7 @@ And, speaking of belt tethers, there is a reasonably high-powered emergency mag 
 
 If you're sitting, lying down, or otherwise attached to furniture, you are literally physically attached to it by magnets, clips, or straps.
 
->[!note] On The Other Hand...
+>[!note] On The Other Hand…
 >This is not *that* hard science fiction, and zero g *sucks*. Gundam itself is, generously, less than consistent about how it actually presents spaceship gravity, up to and including at least one instance of a character taking a bubble bath while on a ship in flight. So feel free to mostly treat this as flavor except when the problems of zero gravity are dramatically relevant.
 
 ## Communications
@@ -31,6 +31,10 @@ Solar-scale communication requires approximately one fuckton of power per light-
 The [[Database/Places/Charun\|Charun]] ferries are large enough to effectively solve the power concern, but their typically high passenger count means that bandwidth is so spread out that, for individuals, there's no real benefit. This also means that the Charuns function as a kind of regularly-scheduled bulk data transfer protocol (or, put more simply, the mail) from the inner rings to Jupiter and vice-versa, albeit with a month or more of lag in each direction. 
 
 The solar system's network of [[Database/Glossary/Satellites\|Satellites]] helps considerably, but you still need to 1. know roughly where the nearest satellite is and 2. actually maintain the connection long enough to send and receive all the data.
+
+The best real-world comparison is the communications infrastructure of the late 19th century, when the telegram had become commonplace. Short messages in raw text form are easy and commonplace, for a nominal fee. Longer letters are either extremely expensive or need to go through the actual physical mail. A full-length novel? Physical transfer or no transfer at all. 
+
+The effect of this is, and this applies to everything from [[Database/Glossary/Fight Pits\|Fight Pits]] results to military engagements: you'll get basic reports of something within about five hours, absolute maximum, if you're on [[Database/Places/Jupiter Sphere/Jupiter\|Jupiter]] and whatever happened happened in a [[Database/Glossary/Colony\|colony]] directly opposite your position on the other side of the sun. Images and detailed reports will take much longer. Footage? That needs a ship with it on a physical drive aboard to get close enough to either use short-range transmission or just have someone sneakernet it to a spot from which it can be uploaded to colony intranet.
 
 
 ```base
