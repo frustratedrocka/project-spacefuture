@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/the-story-so-far/","tags":["index","tracker"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-09T19:29:32.892-05:00","dg-note-properties":{"tags":["index","tracker"],"aliases":["Story Hub"]}}
+{"dg-publish":true,"permalink":"/the-story-so-far/","tags":["index","tracker"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-20T11:16:49.327-05:00","dg-note-properties":{"tags":["index","tracker"],"aliases":["Story Hub"]}}
 ---
 
 

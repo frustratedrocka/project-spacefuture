@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/session-notes/episode-07/","tags":["session"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-16T18:17:52.047-05:00","dg-note-properties":{"tags":["session"],"SESH_Done":false,"SESH_Date":"2026-12-22","SESH_Name":"Initial Exposure","SESH_Next":"[[Episode 08]]","SESH_Prev":"[[Session Notes/Episode 06]]","Scenario":"[[Session Notes/Scenarios/Break Stuff]]","Scenario_Index":3,"Logline":null,"Attending":["[[Player Characters/August Grier]]","[[Player Characters/Lane Gable]]","[[Player Characters/Menodora Thaliana]]","[[Player Characters/Vergen Koni]]"],"NPCs":["[[Database/People/Leukocyte]]"],"Locations":["[[Database/Places/Colonies/Hygiea]]"],"Mechs":["[[Database/Mobile Suits/AP-92 Rejunot]]","[[Database/Mobile Suits/Kerbstomp]]","[[Database/Mobile Suits/ELS-00 Elegant Sky]]","[[Database/Mobile Suits/MEU-1H Hyper Seeker CQC]]","[[Database/Mobile Suits/DM-α Psycho Tank]]"],"Impact":["[[Entity]] Public ::: Private ::: 00YY-MM-DD"],"Changelog":["[[Entity]] ::: Old ::: New"],"Stars_Wishes":["[[Ben]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish"]}}
+{"dg-publish":true,"permalink":"/session-notes/episode-07/","tags":["session"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-20T04:20:16.823-05:00","dg-note-properties":{"tags":["session"],"SESH_Done":false,"SESH_Date":"2026-12-22","SESH_Name":"Initial Exposure","SESH_Next":"[[Episode 08]]","SESH_Prev":"[[Session Notes/Episode 06]]","Scenario":"[[Session Notes/Scenarios/Break Stuff]]","Scenario_Index":3,"Logline":"The rebellion attempts to nip a new threat in the bud.","Attending":["[[Player Characters/August Grier]]","[[Player Characters/Lane Gable]]","[[Player Characters/Menodora Thaliana]]","[[Player Characters/Vergen Koni]]"],"NPCs":["[[Database/People/Leukocyte]]"],"Locations":["[[Database/Places/Colonies/Hygiea]]"],"Mechs":["[[Database/Mobile Suits/AP-92 Rejunot]]","[[Database/Mobile Suits/Kerbstomp]]","[[Database/Mobile Suits/ELS-00 Elegant Sky]]","[[Database/Mobile Suits/MEU-1H Hyper Seeker CQC]]","[[Database/Mobile Suits/DM-α Psycho Tank]]"],"Impact":["[[Entity]] Public ::: Private ::: 00YY-MM-DD"],"Changelog":["[[Entity]] ::: Old ::: New"],"Stars_Wishes":["[[Ben]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish","[[`REDACTED`]] ::: Star ::: Wish"]}}
 ---
 
 
@@ -57,7 +57,7 @@
 
 # Episode 07 \- 
 
-*`=choice(!contains(this.Logline, "!r"+"!") or (contains(this.Logline, "!r"+"!") and contains(this.Logline, "!/r"+"!") and "__DG_PUBLISH__" != "__DG_PUBLISH__"), this.Logline, "REDACTED")`*
+*The rebellion attempts to nip a new threat in the bud.*
 
 !/r!
 
