@@ -135,6 +135,9 @@ body {
   .markdown-embed {
     background-color:var(--page-bg-color-default);
   };
+  .tag {
+    background-color: var(--page-bg-color-light);
+  }
   ::after {
     display:none
   }; 
