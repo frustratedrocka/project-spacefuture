@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/rules/2-character-creation/","tags":["rules","chapter"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-03T00:57:37.982-05:00","dg-note-properties":{"tags":["rules","chapter"]}}
+{"dg-publish":true,"permalink":"/rules/2-character-creation/","tags":["rules","chapter"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-22T20:34:54.004-05:00","dg-note-properties":{"tags":["rules","chapter"]}}
 ---
 
 # Pilot Creation
-**CHARACTER CREATION IS COLLABORATIVE**. Don't show up to the campaign with a character fully locked in - it's best handled as a group activity around the table, as part of a "**SESSION ZERO**" where you discuss and decide on the kind of campaign you want to play in. 
+**CHARACTER CREATION IS COLLABORATIVE**. Don't show up to the campaign with a character fully locked in - it's best handled as a group activity around the table, as part of a “**SESSION ZERO**” where you discuss and decide on the kind of campaign you want to play in. 
 
 It's important that you finish character creation with the answer to a simple question: **WHY IS YOUR CHARACTER IN THE STORY?** What goals are they pursuing that drive the action forwards? What circumstances are pushing them to take on ever-greater levels of risk to get what they want? Characters who don't want to engage with the interesting parts of the fiction and would insist on just staying home where it's safe and comfortable are an important part of the world, but they don't make for good protagonists (Bilbo Baggins may complain through most of his journey, but he *does* voluntarily go on the adventure, and deep down, he wouldn't have it any other way). Actively steering your character into exciting circumstances is a key part of your side of the social contract. 
 
@@ -13,19 +13,19 @@ Don't stress too much about getting your stats, aspects, and stunts perfect at c
 
 ## Name Your Character
 >[!note|s-t]+ Anomia?
->I will not give advice on coming up with names. I'm truly horrendous at it, and appropriate names are highly dependent on the type of game you're playing anyway. The name "Skarbrik Skulldrinker" may be appropriate for a musclebound barbarian in a fantasy setting; it is probably less appropriate in a genteel aristocratic court drama - though I would very much like to see a campaign that actually makes that pairing work.
+>I will not give advice on coming up with names. I'm truly horrendous at it, and appropriate names are highly dependent on the type of game you're playing anyway. The name “Skarbrik Skulldrinker” may be appropriate for a musclebound barbarian in a fantasy setting; it is probably less appropriate in a genteel aristocratic court drama - though I would very much like to see a campaign that actually makes that pairing work.
 
 Every character needs a name. Yours, specifically, needs one at some point prior to reaching [[Rules/2 Character Creation#Phase One Your Adventure\|Phase One]] and writing your third aspect. If you're stumped, there are all sorts of name generators available online that include everything from real-world names organized by linguistic and cultural / national origin to some incredibly specific genre- and trope-based naming conventions.
 
 ## Writing Aspects
 Aspects can describe anything and everything about your character, including but not limited to:
 
-- Significant personality traits or beliefs ("*Sucker for a Pretty Face*", *"Never Leave a Man Behind,"* "*The Only Good Tsyntavian Is a Dead Tsyntavian*"). 
-- The character’s background or profession (*"Educated at the Academy of Blades"*, *"Born a Spacer"*, *"Cybernetic Street Thief"*). 
-- An important possession or noticeable feature (*"My Father’s Bloodstained Sword"*, *"Dressed to the Nines,"* *"Sharp Eyed Veteran"*). 
-- Relationships to people and organizations (*"In League with the Twisting Hand"*, *"The King’s Favor"*, *"Proud Member of the Company of Lords"*). 
-- Problems, goals, or issues the character is dealing with ("*A Price on My Head*", "*The King Must Die*", "*Fear of Heights*"). 
-- Titles, reputations, or obligations the character may have (*"Self-Important Merchant Guildmaster"*, "*Silver-Tongued Scoundrel*", *"Honor-Bound to Avenge My Brother"*).
+- Significant personality traits or beliefs (“*Sucker for a Pretty Face*”, *“Never Leave a Man Behind,”* “*The Only Good Tsyntavian Is a Dead Tsyntavian*”). 
+- The character's background or profession (*“Educated at the Academy of Blades”*, *“Born a Spacer”*, *“Cybernetic Street Thief”*). 
+- An important possession or noticeable feature (*“My Father's Bloodstained Sword”*, *“Dressed to the Nines,”* *“Sharp Eyed Veteran”*). 
+- Relationships to people and organizations (*“In League with the Twisting Hand”*, *“The King's Favor”*, *“Proud Member of the Company of Lords”*). 
+- Problems, goals, or issues the character is dealing with (“*A Price on My Head*”, “*The King Must Die*”, “*Fear of Heights*”). 
+- Titles, reputations, or obligations the character may have (*“Self-Important Merchant Guildmaster”*, “*Silver-Tongued Scoundrel*”, *“Honor-Bound to Avenge My Brother”*).
 
 The best aspects overlap across a few of these categories, which gives you more ways to bring you into play.
 
@@ -42,9 +42,9 @@ If you're struggling to come up with a good aspect, ask yourself: **WHAT'S IMPOR
 >[!aside|s-t] WELCOME PILOTS
 > In this game, every player character is assumed to be a skilled mech pilot, so you don't need to include that as an aspect on your sheet. If you do, use that aspect to define *what kind* of pilot you are, *why* you fight, or something else that distinguishes you from the other PCs.
 
-First, choose a **HIGH CONCEPT**, a phrase that sums up the main thing your character is about - how you'd open the pitch for the character when telling a friend about them (e.g. "*Wizard Private Detective,"* "*Hotheaded Martial Arts Prodigy,*" *"Peace Envoy From The Moon,"* *"Small Girl With A Big Gun*). These can have overlap among the characters, as long as you have something to distinguish how your character is different from the others (e.g. "*Alliance Soldier*" by itself isn't specific enough to work as a high concept in a campaign soldiers fighting for the Alliance; "*Gifted Rookie Alliance Soldier*," "*Vengeful Maverick Alliance Soldier*," "*Grizzled Veteran Alliance Soldier*," or "*Conscientious Defector Alliance Soldier*" are all better).
+First, choose a **HIGH CONCEPT**, a phrase that sums up the main thing your character is about - how you'd open the pitch for the character when telling a friend about them (e.g. “*Wizard Private Detective,”* “*Hotheaded Martial Arts Prodigy,*” *“Peace Envoy From The Moon,”* *“Small Girl With A Big Gun*). These can have overlap among the characters, as long as you have something to distinguish how your character is different from the others (e.g. “*Alliance Soldier*” by itself isn't specific enough to work as a high concept in a campaign soldiers fighting for the Alliance; “*Gifted Rookie Alliance Soldier*,” “*Vengeful Maverick Alliance Soldier*,” “*Grizzled Veteran Alliance Soldier*,” or “*Conscientious Defector Alliance Soldier*” are all better).
 
-Next, choose your **TROUBLE**, the biggest thing complicating your character's existence - a **PERSONAL STRUGGLE** or a **PROBLEMATIC RELATIONSHIP**. This shouldn't be anything easy to solve - if it was, your character would've done so already - but also shouldn't be so omnipresent that it completely paralyzes your character (e.g. something like "attacked by ninjas every hour on the hour" would force the story to be about nothing but fending off constant ninja attacks; "hunted by enemy ninjas" gets at something similar without dominating the narrative). It also shouldn't be directly related to your high concept. For example, if your high concept is "dogged detective," the trouble "the criminal underworld hates me" is dull, because we can already assume it's true based on the high concept. Something more specific, like "Don Giovanni personally hates me," would distinguish and improve it.
+Next, choose your **TROUBLE**, the biggest thing complicating your character's existence - a **PERSONAL STRUGGLE** or a **PROBLEMATIC RELATIONSHIP**. This shouldn't be anything easy to solve - if it was, your character would've done so already - but also shouldn't be so omnipresent that it completely paralyzes your character (e.g. something like “attacked by ninjas every hour on the hour” would force the story to be about nothing but fending off constant ninja attacks; “hunted by enemy ninjas” gets at something similar without dominating the narrative). It also shouldn't be directly related to your high concept. For example, if your high concept is “dogged detective,” the trouble “the criminal underworld hates me” is dull, because we can already assume it's true based on the high concept. Something more specific, like “Don Giovanni personally hates me,” would distinguish and improve it.
 
 ### Phase One: Inciting Incident
 Where did your character's story begin? What was the first thing that marked them as someone worth paying special attention to? 
@@ -107,7 +107,7 @@ When creating your **MECH ASPECTS**, you'll start with a high concept and a trou
 
 Mechs have two gear aspects, representing the equipment loadout you carry into battle. These aspects shape the tactical options available to you and define how your mech actually fights. They can be invoked or compelled like any other aspect, but they also have a few special rules.
 
-A gear aspect can be invoked, compelled, or used as the basis for a declared story detail, as with all other aspects. In addition, it provides a single free invoke per scene in cases where the gear is relevant.
+A gear aspect can be invoked, compelled, or used as the basis for a declared story detail, as with all other aspects. In addition, it provides a **SINGLE FREE INVOKE PER SCNE** in cases where the gear is relevant.
 
 Mech equipment is proportionate to the mech using it, meaning it is enormous, intricate, and requires some lead time for the hangar crew to change out. This means that your gear aspects are not automatically available to rewrite as part of a [[Rules/2 Character Creation#Milestone\|#Milestone]]. Instead, they may be freely changed when any of the following conditions apply:
 
@@ -116,7 +116,7 @@ Mech equipment is proportionate to the mech using it, meaning it is enormous, in
 
 Unless you use a stunt to get an additional, more mechanically detailed permanent capability built into your mech's design (e.g. a transformation, prototype defense technology, advanced neural link, or other complex feature), these aspects are assumed to be the *only* equipment your mech deploys with above whatever baseline your table agrees on in session 0.
 
-There is no set equipment list, so you're free to outfit your mech with whatever gear you can dream up, but you must still work with the GM and other players to make sure you're all on the same page about what a gear aspect can actually do. The group has to agree on how many ways a single gear aspect can solve problems and what kinds of problems each aspect can answer. For example, "Guided Missile Rack" isn't a meaningfully different gear aspect from "Chest Compartment Clustered Micro-Missile Pods" - both solve problems by blowing them up at range. But "specialized sub-missile array" could include heat-seekers, bunker busters, chaff pods, and all manner of other tricks - suddenly, the scope of what the aspect can do has widened enormously. 
+There is no set equipment list, so you're free to outfit your mech with whatever gear you can dream up, but you must still work with the GM and other players to make sure you're all on the same page about what a gear aspect can actually do. The group has to agree on how many ways a single gear aspect can solve problems and what kinds of problems each aspect can answer. For example, “Guided Missile Rack” isn't a meaningfully different gear aspect from “Chest Compartment Clustered Micro-Missile Pods” - both solve problems by blowing them up at range. But “specialized sub-missile array” could include heat-seekers, bunker busters, chaff pods, and all manner of other tricks - suddenly, the scope of what the aspect can do has widened enormously. 
 
 **EXAMPLES** Beam Saber, Heat Axe, Shoulder Shield, Twin Head-Mounted Vulcans, Mega Bazooka Launcher, Enhanced Booster Binder, Atmospheric Re-Entry Balloon, Psi-Controlled Drone Swarm, Anti-Sensor Stealth Suite
 
@@ -124,10 +124,10 @@ There is no set equipment list, so you're free to outfit your mech with whatever
 
 The GM may offer a special type of compel to **DESTROY** a piece of gear. This can represent a weapon running out of ammo, a piece of equipment breaking, simply being disarmed, or something else. The GM may do this at any time as long as the aspect has already been relevant at least once during the current scene.
 
-Special rules apply if gear is destroyed as part of your mech suffers a breakdown other than Dented. This can occur either before you write the breakdown aspect ("I'll offer a fate point if this knocks off your *Enhanced Sensor Array*") or after ("You said your arm got damaged; have a fate point if that also took out your *Shoulder Cannon*"). In this circumstance, the compel can be refused for free, without requiring a fate point. 
+Special rules apply if gear is destroyed as part of your mech suffers a breakdown other than Dented. This can occur either before you write the breakdown aspect (“I'll offer a fate point if this knocks off your *Enhanced Sensor Array*”) or after (“You said your arm got damaged; have a fate point if that also took out your *Shoulder Cannon*”). In this circumstance, the compel can be refused for free, without requiring a fate point. 
 
 > [!note] Incentive Structures
-> By the logic set out in [[Rules/1 Core Rules#Compelling an Aspect\|1 Core Rules#Compelling an Aspect]], gear destruction *should* count as an Event compel and require a fate point to refuse. It gets a special carveout here because it would otherwise create a warped incentive structure around writing Breakdowns. If the players learn "I need to be careful what I write, because otherwise I might get charged a fate point to not lose more function than I intended," then writing Breakdown becomes a potentially adversarial exercise in defensive fiction-lawyering. Making refusal free preserves the intended effect: the compel turns up the pressure, or emerges as a natural extension of what just happened, but doesn't punish the player for insufficiently specific paranoia. 
+> By the logic set out in [[Rules/1 Core Rules#Compelling an Aspect\|1 Core Rules#Compelling an Aspect]], gear destruction *should* count as an Event compel and require a fate point to refuse. It gets a special carveout here because it would otherwise create a warped incentive structure around writing Breakdowns. If the players learn “I need to be careful what I write, because otherwise I might get charged a fate point to not lose more function than I intended,” then writing Breakdown becomes a potentially adversarial exercise in defensive fiction-lawyering. Making refusal free preserves the intended effect: the compel turns up the pressure, or emerges as a natural extension of what just happened, but doesn't punish the player for insufficiently specific paranoia. 
 
  If the fiction allows for gear change as described above, then you may replace the destroyed gear aspect at the first opportunity. Otherwise, unless you've established the gear aspect as something irreplaceable like a bleeding-edge prototype, you'll get it back when the breakdown clears at the next Breakthrough. See [[Rules/4 Challenges, Conflicts, & Contests#Harm and Mechs\|4 Challenges, Conflicts, & Contests#Harm and Mechs]] for the full rules on suffering and clearing breakdown.
 
@@ -144,7 +144,7 @@ You may replace your mech voluntarily at any [[Rules/2 Character Creation#Breakt
 >[!aside|show-title]+ HOW BIG IS BIG?  
 >Most Mobile Suits from UC Gundam, which is what the scale rules are primarily calibrated around, are roughly 16 to 22 meters tall. Some late-UC units like the Qubeley, Sazabi, Nightingale, and Kshatriya reach upwards of 25 and, depending on how you measure, over 30. Extreme outliers include the Psycho Gundam at around 40 meters tall, the Big Zam at roughly 60 meters, and the Neo Zeong topping out at 120 meters.  
 >  
-> Outside Gundam, Armored Cores from the 4th and 6th generations are also roughly 18 meters, while other generations sit at 10-12 meters. Media that attempts a more grounded tone like Patlabor, Full Metal Panic, or (for a *very limited* definition of "grounded") Code Geass typically locks all their mechs within the 10-14 meter band. All the way on the other end, EVA units are "as large as the scene needs them to be" or 80 meters depending on continuity, while Gurren Lagann ultimately escalates to such extremes that its scales are more comparable to galaxies than people.
+> Outside Gundam, Armored Cores from the 4th and 6th generations are also roughly 18 meters, while other generations sit at 10-12 meters. Media that attempts a more grounded tone like Patlabor, Full Metal Panic, or (for a *very limited* definition of “grounded”) Code Geass typically locks all their mechs within the 10-14 meter band. All the way on the other end, EVA units are “as large as the scene needs them to be” or 80 meters depending on continuity, while Gurren Lagann ultimately escalates to such extremes that its scales are more comparable to galaxies than people.
 
 Mechs have a **SCALE**, a number that models the way that being in a mech radically changes your capabilities without having to use completely separate rulesets for on-foot and in-mech gameplay. Scale is tracked using an abstract ladder from 1 to 5. By default:
 
@@ -164,7 +164,7 @@ Scale modifies the dice in two ways:
 - In general, when attempting an action where the scale difference between you and your opposition makes things easier (e.g. evading a mech's sensors; throwing a car; painting a target), the opposition should be adjusted down by the difference in your scales. When the difference makes things harder (e.g. fighting a mech with small arms while on foot; precision repair work; dentistry), adjust the opposition up by the difference. This does not stack on opposed rolls; apply the bonus or penalty only to the defense.
 - Any time an attack by a larger-scale opponent succeeds against a lower scale opponent, double the scale difference and add that number to the amount of hits scored above the target. This stacks with the first rule, so if a Scale 2 mech shoots at a Scale 0 character on foot, the on-foot character's Defend roll is already reduced by 2 (since it's the opposition for the mech), then, if the attack is successful, four more hits are added before assigning strain or consequences. The intent here is to model the idea that anyone not in a mech who takes a direct hit from a mech-sized weapon is likely to be reduced to red paste, without making that into a hard guarantee - Fate protagonists are durable; therefore, if you survived, it *wasn't* a direct hit.
  
-You are encouraged to come up with creative ways to circumvent or nullify the scale modifiers, like blowing off a mech's sensor array to force the pilot to open the cockpit and expose their body to direct fire, or a mech stunt with a specific application to small-scale precision work like "Nested Manipulators." The GM should use their best judgement and err on the side of "difficult but fair" when assigning scale and adjudicating modifiers for  things that are still within the realm of mech combat. For anything too large to count as a mech even by the most generous possible definition, an approach other than direct combat with the massive target will be needed (e.g. the Death Star trench run, where the rebels faced ferocious and extended opposition from comparably-scaled ships and point defenses in order to reach an exploitable weak spot they could actually affect, but never had to deal with the Death Star's planet-killing superlaser). 
+You are encouraged to come up with creative ways to circumvent or nullify the scale modifiers, like blowing off a mech's sensor array to force the pilot to open the cockpit and expose their body to direct fire, or a mech stunt with a specific application to small-scale precision work like “Nested Manipulators.” The GM should use their best judgement and err on the side of “difficult but fair” when assigning scale and adjudicating modifiers for things that are still within the realm of mech combat. For anything too large to count as a mech even by the most generous possible definition, an approach other than direct combat with the massive target will be needed (e.g. the Death Star trench run, where the rebels faced ferocious and extended opposition from comparably-scaled ships and point defenses in order to reach an exploitable weak spot they could actually affect, but never had to deal with the Death Star's planet-killing superlaser). 
 
 # Advancement
 ## Milestone
@@ -195,13 +195,13 @@ Breakthroughs occur at the **END OF A SCENARIO**. They are more significant than
 >[!aside] 
 >You'll notice Approaches are harder to alter and increase than skills. Approaches represent something fundamental about how your character engages with the world; skills are more flexible because they model narrower capabilities.
 
-If the GM feels a major story  development has concluded and it's time for the characters to power up, they may also offer one or both of the following:
+If the GM feels a major story development has concluded and it's time for the characters to power up, they may also offer one or both of the following:
 
 - Gain a point of refresh, which you can immediately spend to buy a new stunt if you like.
 - Increase an approach rating by 1.
 
 ## Improving Ranks
-When improving a skill rank, you must maintain a "column" structure. Each step may not have more skills than the step below it. That may mean you need to promote a few unranked skills first - or, you may save up your skill points rather than spend them immediately, allowing big increases all at once.
+When improving a skill rank, you must maintain a “column” structure. Each step may not have more skills than the step below it. That may mean you need to promote a few unranked skills first - or, you may save up your skill points rather than spend them immediately, allowing big increases all at once.
 
 |     | VALID |     |     |     | INVALID |     |
 | :-: | :---: | :-: | --- | :-: | :-----: | :-: |

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/mobile-suits/mgu-23-seeker-cqc/","tags":["mech","entity"],"noteIcon":"","updated":"2026-12-02T16:48:43.100-05:00","dg-note-properties":{"tags":["mech","entity"],"aliases":["Seeker CQC"],"Portrait":"[[Admin/Attachments/GB4_Seeker_CQC_SQ.webp]]","MECH_Concept":"Martian Ground War Era Fast-Attack Suit","MECH_Trouble":"Weak Armor","MECH_Gear":["Bastard Sword","Composite Pile Shield"],"MECH_Stunts":[null],"Faction":["[[Database/Factions/Republic Of Mars]]","[[Database/Factions/Independent]]"],"DEV_From":["[[Database/Mobile Suits/MGU-20 Seeker]]"],"cl":102}}
+{"dg-publish":true,"permalink":"/database/mobile-suits/mgu-23-seeker-cqc/","tags":["mech","entity"],"noteIcon":"","updated":"2026-12-22T18:27:17.264-05:00","dg-note-properties":{"tags":["mech","entity"],"aliases":["Seeker CQC"],"Portrait":"[[Admin/Attachments/GB4_Seeker_CQC_SQ.webp]]","MECH_Concept":"Martian Ground War Era Fast-Attack Suit","MECH_Trouble":"Weak Armor","MECH_Gear":["Bastard Sword","Composite Pile Shield"],"MECH_Stunts":["**JUMP JETS** Once per conflict, if an obstruction between zones would normally require an Overcome roll to traverse, you may automatically tie and take harm equal to the opposition."],"Faction":["[[Database/Factions/Republic Of Mars]]","[[Database/Factions/Independent]]"],"DEV_From":["[[Database/Mobile Suits/MGU-20 Seeker]]"],"cl":102}}
 ---
 
 # 
@@ -22,7 +22,7 @@
 > <table class="dataview table-view-table"><thead class="table-view-thead"><tr class="table-view-tr-header"><th class="table-view-th"><span>Known Armaments</span></th></tr></thead><tbody class="table-view-tbody"><tr><td><span>Bastard Sword</span></td></tr><tr><td><span>Composite Pile Shield</span></td></tr></tbody></table><span data-tag-name="dg-ready" aria-hidden="true" style="display: none;"></span>
 
 > [!blank|flex embed clean] MECH STUNTS
-> <table class="dataview table-view-table"><thead class="table-view-thead"><tr class="table-view-tr-header"><th class="table-view-th"><span>Mech Stunts</span></th></tr></thead><tbody class="table-view-tbody"></tbody></table><span data-tag-name="dg-ready" aria-hidden="true" style="display: none;"></span>
+> <table class="dataview table-view-table"><thead class="table-view-thead"><tr class="table-view-tr-header"><th class="table-view-th"><span>Mech Stunts</span></th></tr></thead><tbody class="table-view-tbody"><tr><td><span><strong>JUMP JETS</strong> Once per conflict, if an obstruction between zones would normally require an Overcome roll to traverse, you may automatically tie and take harm equal to the opposition.</span></td></tr></tbody></table><span data-tag-name="dg-ready" aria-hidden="true" style="display: none;"></span>
 
 # Notes
 

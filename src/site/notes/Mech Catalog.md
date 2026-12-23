@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/mech-catalog/","tags":["tracker","index"],"noteIcon":"","updated":"2026-12-09T04:24:21.447-05:00","dg-note-properties":{"tags":["tracker","index"]}}
+{"dg-publish":true,"permalink":"/mech-catalog/","tags":["tracker","index"],"noteIcon":"","updated":"2026-12-22T14:41:07.614-05:00","dg-note-properties":{"tags":["tracker","index"]}}
 ---
 
 > [!cards|dataview notion 5 img-small] FACTION MECHS
@@ -14,6 +14,7 @@
 > | ![Admin/Attachments/Hoplite_SQ.webp\|Hoplite_SQ.webp](/img/user/Admin/Attachments/Hoplite_SQ.webp)                   | **[[Database/Mobile Suits/TF-8 Hoplite\|Hoplite]]**                    | Iconic Line Mech                             |
 > | ![Admin/Attachments/Hoplite_Striker_SQ.webp\|Hoplite_Striker_SQ.webp](/img/user/Admin/Attachments/Hoplite_Striker_SQ.webp)   | **[[Database/Mobile Suits/TF-8S Hoplite Striker\|Hoplite Striker]]**   | Heavy Assault Line Mech                      |
 > | ![Admin/Attachments/Hyper_Seeker_CQC_SQ.webp\|Hyper_Seeker_CQC_SQ.webp](/img/user/Admin/Attachments/Hyper_Seeker_CQC_SQ.webp) | **[[Database/Mobile Suits/MEU-1H Hyper Seeker CQC\|Hyper Seeker]]**    | Speedy CQC                                   |
+> | ![Admin/Attachments/Derpmobile_Alpha_SQ.jpg\|Derpmobile_Alpha_SQ.jpg](/img/user/Admin/Attachments/Derpmobile_Alpha_SQ.jpg)   | **[[Database/Mobile Suits/MD-α Intasome\|Intasome]]**                  | Wrecked Cult Hivetech Prototype              |
 > | ![Admin/Attachments/Theseus_SQ.webp\|Theseus_SQ.webp](/img/user/Admin/Attachments/Theseus_SQ.webp)                   | **[[Database/Mobile Suits/Kerbstomp\|Kerbstomp]]**                     | Street-Trash Brawler                         |
 > | ![Admin/Attachments/RebelGruntSuit_SQ.webp\|RebelGruntSuit_SQ.webp](/img/user/Admin/Attachments/RebelGruntSuit_SQ.webp)     | **[[Database/Mobile Suits/AP-92 Rejunot\|Rejunot]]**                   | Modernized Rebel Grunt Suit                  |
 > | ![Admin/Attachments/GB4_Seeker_SQ.webp\|GB4_Seeker_SQ.webp](/img/user/Admin/Attachments/GB4_Seeker_SQ.webp)             | **[[Database/Mobile Suits/MGU-20 Seeker\|Seeker]]**                    | Martian Ground War Grunt Suit                |

@@ -16,7 +16,7 @@
 > |Previous|Next|
 > |:---|---:|
 > |[[Session Notes/Episode 05\|Episode 05]]|[[Session Notes/Episode 07\|Episode 07]] |
-> |Postmortem|\- |
+> |Postmortem|Initial Exposure|
 >
 >## Present
 >> [!cards|3 collapse]
@@ -146,4 +146,4 @@ They gave Vergen the scarring on his face and he's terrified that they're after 
 >[[Session Notes/Scenarios/Break Stuff\|Break Stuff]]
 >
 >**Next**
->[[Session Notes/Episode 07\|Episode 07]] \- 
+>[[Session Notes/Episode 07\|Episode 07]] \- Initial Exposure

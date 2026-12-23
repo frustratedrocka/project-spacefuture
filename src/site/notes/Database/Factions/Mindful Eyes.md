@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/factions/mindful-eyes/","tags":["faction"],"noteIcon":"","updated":"2026-12-09T16:18:27.373-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Mindful Eyes]]","Beliefs":["Don't Let Your Gift Be Abused","Survival Through Secrecy"],"Paragon":"[[Database/People/The Mother And The Father]]","Fealty":6,"Fellowship":8,"Force":2,"Fraternity":4,"Scale":3,"aliases":["Hive"],"cl":110}}
+{"dg-publish":true,"permalink":"/database/factions/mindful-eyes/","tags":["faction"],"noteIcon":"","updated":"2026-12-22T19:37:03.893-05:00","dg-note-properties":{"tags":["faction"],"Faction":"[[Database/Factions/Mindful Eyes]]","Beliefs":["Don't Let Your Gift Be Abused","Survival Through Secrecy"],"Paragon":"[[Database/People/The Mother And The Father]]","Fealty":6,"Fellowship":8,"Force":2,"Fraternity":4,"Scale":3,"aliases":["Hive"],"cl":110}}
 ---
 
 # 
@@ -13,7 +13,7 @@
 >>|||
 >>|--|--|
 >>|**PARAGON**|[[Database/People/The Mother And The Father\|The Mother And The Father]]|
->>|**BELIEFS**|"Don't Let Your Gift Be Abused",<br>"Survival Through Secrecy"|
+>>|**BELIEFS**|“Don't Let Your Gift Be Abused",<br>"Survival Through Secrecy”|
 >>|**SCALE**|3|
 >
 >|SKILL|RANK|
@@ -37,7 +37,7 @@ Paragons: Mother and Father. Nature and nurture with structure and care.
 
 Fellowship: Care for your fellow Eye. Make sure we stay together through tough times. 
 
-Fealty: Above all else, never let your power be abused. We've been used once before... but not again. 
+Fealty: Above all else, never let your power be abused. We've been used once before… but not again. 
 
 Fraternity: With wars and conflicts, some still have connections with some of their allies. 
 

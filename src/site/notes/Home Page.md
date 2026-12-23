@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["tracker","gardenEntry"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-14T02:07:42.456-05:00","dg-note-properties":{"tags":["tracker","gardenEntry"],"SESH_Next":"[[Session Notes/Episode 07]]","PCs_Current":["[[Player Characters/August Grier|Auggie]]","[[Player Characters/Lane Gable|Lane]]","[[Player Characters/Menodora Thaliana|Mena]]","[[Player Characters/Vergen Koni|Verg]]"]}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["tracker","gardenEntry"],"dgShowToc":true,"noteIcon":"","updated":"2026-12-22T23:08:58.555-05:00","dg-note-properties":{"tags":["tracker","gardenEntry"],"SESH_Next":"[[Session Notes/Episode 08]]","PCs_Current":["[[Player Characters/August Grier|Auggie]]","[[Player Characters/Lane Gable|Lane]]","[[Player Characters/Menodora Thaliana|Mena]]","[[Player Characters/Vergen Koni|Verg]]"]}}
 ---
 
 >[!infobox|wm-sm wikipedia embed clean collapse]
@@ -27,28 +27,32 @@
 >**[[Solar Map\|MAP]]**
 
 
-# Next: [[Session Notes/Episode 07\|Episode 07]] - Dec 22, 2026
-*[[Session Notes/Scenarios/Break Stuff\|Break Stuff]] Part 3*
+# Next: [[Session Notes/Episode 08\|Episode 08]] - Dec 5, 2027
+*[[Mission 04\|Mission 04]] Part 1*
 
 ## Where Are You
-**[[Database/Places/Colonies/Hygiea\|Hygiea]]** - Remote Industrial Colony Throwing In With Rebels. Control: [[Database/Factions/Rebels\|Rebels]], Safe-ish Harbor
+**[[Database/Things/Fishbone\|Fishbone]]** - Rebel Destroyer, Closest Thing To Home. Control: \-, Courtesy Of the Consortium
 
 ## What Are You Doing
 Bringing news of [[Database/Factions/Hive Cult\|Hive Cult]] presence on [[Database/Places/Colonies/Hygiea\|Hygiea]] to [[Database/People/Gen Bashaba\|Bashaba]] and [[Database/People/Artel Ward\|Ward]] and seeing what they're willing to let you do about it
 
 # Previously On Zero Sum
 
-| EP                                  | Impact                                                                                                                                                                                                               |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Session Notes/Episode 05\|05]] | #INTEL [[Database/People/Carlo Estashee\|Carlo]]'s / [[Database/People/Beaujolais Rigg\|Rigg]]'s / [[Database/Factions/Blender's Edge\|Blender's Edge]]'s goal was the theft or destruction of an experimental [[Database/Glossary/Mobile Suit\|Mobile Suit]] component being developed on [[Database/Places/Colonies/Hygiea\|Hygiea]]                 |
-| [[Session Notes/Episode 05\|05]] | [[Player Characters/August Grier\|August Grier]] assigned an [[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]] while the [[Database/Mobile Suits/TF-8C Hoplite Custom\|Cossack]] is undergoing repairs                                                                                                     |
-| [[Session Notes/Episode 05\|05]] | [[Player Characters/Menodora Thaliana\|Menodora Thaliana]] placed under [[Player Characters/Lane Gable\|Lane Gable]]'s direct supervision for remainder of [[Database/Places/Colonies/Hygiea\|Hygiea]] stay                                                                                                              |
-| [[Session Notes/Episode 05\|05]] | #INTEL The [[Database/Mobile Suits/KUD-20 Telomane\|KUD-20 Telomane]]'s manufacturer marks have been drilled out                                                                                                                                            |
-| [[Session Notes/Episode 05\|05]] | New mission assigned: break into the local [[Database/Mobile Suits/CS-832 Akoni\|Akoni]] garrison *on foot* and *subtly* sabotage the [[Database/Factions/Apsis\|Apsis]] suits.                                                                                     |
-| [[Session Notes/Episode 05\|05]] | [[Player Characters/Vergen Koni\|Vergen Koni]] spotted by the [[Database/Factions/Hive Cult\|Hive Cult]] on [[Database/Places/Colonies/Hygiea\|Hygiea]]; successfully followed through the Cubes, but they have a picture of his face #HIVE                                                                       |
-| [[Session Notes/Episode 06\|06]] | [[Player Characters/Lane Gable\|Lane]] pickpocketed [[Database/People/Nikomo Grue\|Nikomo Grue]]'s [[Database/Places/Colonies/Hygiea#Apsis Distribution Center\|keycard]], [[Player Characters/Menodora Thaliana\|Mena]] honeypotted him but had to give him her actual contact info                           |
-| [[Session Notes/Episode 06\|06]] | [[Player Characters/Menodora Thaliana\|Mena]] managed to upload a worm into an [[Database/Mobile Suits/CS-832 Akoni\|Akoni]] that will spread through the garrison, with a kill code given to [[Database/Places/Colonies/Hygiea\|Hygiea]] command                                             |
-| [[Session Notes/Episode 06\|06]] | [[Player Characters/Vergen Koni\|Verg]], while shitfaced, and [[Player Characters/Lane Gable\|Lane]] have a conversation about the possibility of Lane taking up leadership of First Wing. Verg is in favor and says he needs guidance. #FROM_THE_ASHES  |
+| EP                                  | Impact                                                                                                                                                                                                                             |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Session Notes/Episode 05\|05]] | #INTEL [[Database/People/Carlo Estashee\|Carlo]]'s / [[Database/People/Beaujolais Rigg\|Rigg]]'s / [[Database/Factions/Blender's Edge\|Blender's Edge]]'s goal was the theft or destruction of an experimental [[Database/Glossary/Mobile Suit\|Mobile Suit]] component being developed on [[Database/Places/Colonies/Hygiea\|Hygiea]]                               |
+| [[Session Notes/Episode 05\|05]] | [[Player Characters/August Grier\|August Grier]] assigned an [[Database/Mobile Suits/AP-92 Rejunot\|AP-92 Rejunot]] while the [[Database/Mobile Suits/TF-8C Hoplite Custom\|Cossack]] is undergoing repairs                                                                                                                   |
+| [[Session Notes/Episode 05\|05]] | [[Player Characters/Menodora Thaliana\|Menodora Thaliana]] placed under [[Player Characters/Lane Gable\|Lane Gable]]'s direct supervision for remainder of [[Database/Places/Colonies/Hygiea\|Hygiea]] stay                                                                                                                            |
+| [[Session Notes/Episode 05\|05]] | #INTEL The [[Database/Mobile Suits/KUD-20 Telomane\|KUD-20 Telomane]]'s manufacturer marks have been drilled out                                                                                                                                                          |
+| [[Session Notes/Episode 05\|05]] | New mission assigned: break into the local [[Database/Mobile Suits/CS-832 Akoni\|Akoni]] garrison *on foot* and *subtly* sabotage the [[Database/Factions/Apsis\|Apsis]] suits.                                                                                                   |
+| [[Session Notes/Episode 05\|05]] | [[Player Characters/Vergen Koni\|Vergen Koni]] spotted by the [[Database/Factions/Hive Cult\|Hive Cult]] on [[Database/Places/Colonies/Hygiea\|Hygiea]]; successfully followed through the Cubes, but they have a picture of his face #HIVE                                                                                     |
+| [[Session Notes/Episode 06\|06]] | [[Player Characters/Lane Gable\|Lane]] pickpocketed [[Database/People/Nikomo Grue\|Nikomo Grue]]'s [[Database/Places/Colonies/Hygiea#Apsis Distribution Center\|keycard]], [[Player Characters/Menodora Thaliana\|Mena]] honeypotted him but had to give him her actual contact info                                         |
+| [[Session Notes/Episode 06\|06]] | [[Player Characters/Menodora Thaliana\|Mena]] managed to upload a worm into an [[Database/Mobile Suits/CS-832 Akoni\|Akoni]] that will spread through the garrison, with a kill code given to [[Database/Places/Colonies/Hygiea\|Hygiea]] command                                                           |
+| [[Session Notes/Episode 06\|06]] | [[Player Characters/Vergen Koni\|Verg]], while shitfaced, and [[Player Characters/Lane Gable\|Lane]] have a conversation about the possibility of Lane taking up leadership of First Wing. Verg is in favor and says he needs guidance. #FROM_THE_ASHES                |
+| [[Session Notes/Episode 07\|07]] | [[Database/People/Kiya Kotobu\|Kiya Kotobu]] authorized the [[Database/Factions/Rebels\|Rebels]] to strike against the [[Database/Factions/Hive Cult\|Hive Cult]] presence on [[Database/Places/Colonies/Hygiea\|Hygiea]].                                                                                                                              |
+| [[Session Notes/Episode 07\|07]] | #INTEL The [[Database/Factions/Hive Cult\|Hive Cult]] took over an apartment building in the Cubes district of [[Database/Places/Colonies/Hygiea\|Hygiea]] and converted it into a hangar for the experimental [[Database/Mobile Suits/MD-α Intasome\|MD-α Intasome]] project.                                                        |
+| [[Session Notes/Episode 07\|07]] | The [[Database/Mobile Suits/MD-α Intasome\|MD-α Intasome]] was discovered and destroyed on [[Database/Places/Colonies/Hygiea\|Hygiea]], but not before the [[Database/Factions/Hive Cult\|Hive Cult]] computer in its hangar finished uploading something somewhere.                                                                  |
+| [[Session Notes/Episode 07\|07]] | First Wing discovered that the [[Database/Mobile Suits/MD-α Intasome\|Intasome]]'s [[Database/People/Coenocyte\|pilot]] was physically wired into the suit. [[Player Characters/Menodora Thaliana\|Mena]] felt his mind flicker and die at the exact moment its remaining shield arm fell. |
 
 { .block-language-dataview}
 
