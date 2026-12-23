@@ -18,7 +18,11 @@
   "/Admin": [
     "Lines & Veils",
     "Player Intake Form",
-    "Site Tech"
+    "Site Tech",
+    "Excalidraw"
+  ],
+  "/Admin/Excalidraw": [
+    "Apsis Distro Map"
   ],
   "/Database": [
     "Factions",
@@ -70,11 +74,12 @@
     "MEU-1H Hyper Seeker CQC",
     "MGU-20 Seeker",
     "MGU-23 Seeker CQC",
-    "SE-832 Akoni",
-    "SE-832E Akoni Command Type",
     "TF-8 Hoplite",
     "TF-8C Hoplite Custom",
-    "TF-8S Hoplite Striker"
+    "TF-8S Hoplite Striker",
+    "CS-832 Akoni",
+    "CS-832E Akoni Command Type",
+    "MD-α Intasome"
   ],
   "/Database/People": [
     "Anatol Garza",
@@ -94,7 +99,9 @@
     "The Mother And The Father",
     "The Pirate King",
     "The Queen",
-    "Vantrin Almeyer"
+    "Vantrin Almeyer",
+    "Kiya Kotobu",
+    "Nikomo Grue"
   ],
   "/Database/Places": [
     "Colonies",
@@ -156,6 +163,7 @@
   ],
   "/Session Notes": [
     "Scenarios",
+    "World Jam",
     "Episode 00A",
     "Episode 00B",
     "Episode 01",
@@ -163,14 +171,18 @@
     "Episode 03",
     "Episode 04",
     "Episode 05",
-    "World Jam"
+    "Episode 06",
+    "Episode 07"
   ],
   "/Session Notes/Scenarios": [
     "Into The Blender",
     "Pregame Setup",
-    "Rats In The Cellar"
+    "Rats In The Cellar",
+    "Break Stuff"
   ],
   "/Threads": [
-    "Rat Hunt"
+    "Rat Hunt",
+    "From The Ashes",
+    "Hive Hunt"
   ]
 }
