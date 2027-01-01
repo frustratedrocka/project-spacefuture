@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/mech-catalog/","tags":["tracker","index"],"noteIcon":"","updated":"2026-12-22T14:41:07.614-05:00","dg-note-properties":{"tags":["tracker","index"]}}
+{"dg-publish":true,"permalink":"/mech-catalog/","tags":["tracker","index"],"noteIcon":"","updated":"2026-12-23T08:23:24.291-05:00","dg-note-properties":{"tags":["tracker","index"]}}
 ---
 
 > [!cards|dataview notion 5 img-small] FACTION MECHS

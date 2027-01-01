@@ -27,8 +27,8 @@
 >**[[Solar Map\|MAP]]**
 
 
-# Next: [[Session Notes/Episode 08\|Episode 08]] - Dec 5, 2027
-*[[Mission 04\|Mission 04]] Part 1*
+# Next: [[Session Notes/Episode 08\|Episode 08]] - Jan 5, 2027
+*[[Session Notes/Scenarios/Mission 04\|Mission 04]] Part 1*
 
 ## Where Are You
 **[[Database/Things/Fishbone\|Fishbone]]** - Rebel Destroyer, Closest Thing To Home. Control: \-, Courtesy Of the Consortium
@@ -49,8 +49,8 @@ Bringing news of [[Database/Factions/Hive Cult\|Hive Cult]] presence on [[Databa
 | [[Session Notes/Episode 06\|06]] | [[Player Characters/Lane Gable\|Lane]] pickpocketed [[Database/People/Nikomo Grue\|Nikomo Grue]]'s [[Database/Places/Colonies/Hygiea#Apsis Distribution Center\|keycard]], [[Player Characters/Menodora Thaliana\|Mena]] honeypotted him but had to give him her actual contact info                                         |
 | [[Session Notes/Episode 06\|06]] | [[Player Characters/Menodora Thaliana\|Mena]] managed to upload a worm into an [[Database/Mobile Suits/CS-832 Akoni\|Akoni]] that will spread through the garrison, with a kill code given to [[Database/Places/Colonies/Hygiea\|Hygiea]] command                                                           |
 | [[Session Notes/Episode 06\|06]] | [[Player Characters/Vergen Koni\|Verg]], while shitfaced, and [[Player Characters/Lane Gable\|Lane]] have a conversation about the possibility of Lane taking up leadership of First Wing. Verg is in favor and says he needs guidance. #FROM_THE_ASHES                |
-| [[Session Notes/Episode 07\|07]] | [[Database/People/Kiya Kotobu\|Kiya Kotobu]] authorized the [[Database/Factions/Rebels\|Rebels]] to strike against the [[Database/Factions/Hive Cult\|Hive Cult]] presence on [[Database/Places/Colonies/Hygiea\|Hygiea]].                                                                                                                              |
-| [[Session Notes/Episode 07\|07]] | #INTEL The [[Database/Factions/Hive Cult\|Hive Cult]] took over an apartment building in the Cubes district of [[Database/Places/Colonies/Hygiea\|Hygiea]] and converted it into a hangar for the experimental [[Database/Mobile Suits/MD-α Intasome\|MD-α Intasome]] project.                                                        |
+| [[Session Notes/Episode 07\|07]] | [[Database/People/Kiya Kotobu\|Kiya Kotobu]] authorized the [[Database/Factions/Rebels\|Rebels]] to strike against the [[Database/Factions/Hive Cult\|Hive Cult]] presence on [[Database/Places/Colonies/Hygiea\|Hygiea]]. #HIVE                                                                                                                        |
+| [[Session Notes/Episode 07\|07]] | #INTEL The [[Database/Factions/Hive Cult\|Hive Cult]] took over an apartment building in the Cubes district of [[Database/Places/Colonies/Hygiea\|Hygiea]] and converted it into a hangar for the experimental [[Database/Mobile Suits/MD-α Intasome\|MD-α Intasome]] project. #HIVE                                                  |
 | [[Session Notes/Episode 07\|07]] | The [[Database/Mobile Suits/MD-α Intasome\|MD-α Intasome]] was discovered and destroyed on [[Database/Places/Colonies/Hygiea\|Hygiea]], but not before the [[Database/Factions/Hive Cult\|Hive Cult]] computer in its hangar finished uploading something somewhere.                                                                  |
 | [[Session Notes/Episode 07\|07]] | First Wing discovered that the [[Database/Mobile Suits/MD-α Intasome\|Intasome]]'s [[Database/People/Coenocyte\|pilot]] was physically wired into the suit. [[Player Characters/Menodora Thaliana\|Mena]] felt his mind flicker and die at the exact moment its remaining shield arm fell. |
 

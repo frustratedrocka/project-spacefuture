@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/database/glossary/ship/","tags":["lore","index"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-16T22:02:06.019-05:00","dg-note-properties":{"tags":["lore","index"]}}
+{"dg-publish":true,"permalink":"/database/glossary/ship/","tags":["lore","index"],"dgShowInlineTitle":true,"dgShowToc":true,"noteIcon":"","updated":"2026-12-30T22:22:15.254-05:00","dg-note-properties":{"tags":["lore","index"]}}
 ---
 
 # A brief history of space battles
@@ -12,6 +12,11 @@
 6. [[Database/Glossary/Mobile Suit\|Mobile Suits]] emerge, trading speed for enormous agility gains, multi-theater viability, and the ability to fulfill the roles of both fighter and bomber within the same battle by changing weaponry. And here we still are.
 
 # Getting around
+>[!blank|right ws-med collapse]
+> ![MS_Era_095.png](/img/user/Admin/Attachments/MS_Era_095.png)
+>> [!caption|sban] 
+>> Common sleeping quarters. Note the bed straps in the foreground and sailor in mag boots in the background.
+
 **There is no such thing as general shipboard artificial gravity.** So, even in civilian clothes, there's a few things that you just plain do not leave your quarters without, and they conveniently all live on your belt. 
 
 Electric mag-boots are standard; you turn them on via a belt switch when you want to stand in one spot or walk and off when you need to kick off something and float free. 
